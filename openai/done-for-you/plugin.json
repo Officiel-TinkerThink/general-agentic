@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "done-for-you",
+  "version": "0.3.1",
+  "description": "Ask in plain words and get a finished, checked result: reports, letters, plans, comparisons and data answers. A lead assistant sizes the job, sends researchers to the web, and has a critic and a fact-checker review the work before you see it.",
+  "author": {
+    "name": "Officiel-TinkerThink"
+  },
+  "repository": "https://github.com/Officiel-TinkerThink/general-agentic",
+  "keywords": [
+    "research",
+    "writing",
+    "planning",
+    "decisions",
+    "non-technical",
+    "productivity",
+    "fact-check"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Done For You",
+        "shortDescription": "Ask in plain words, get the finished result, already checked.",
+        "longDescription": "For people who are not technical. Sizes the job, researches with sources, has a critic and a fact-checker review the work, fixes what they find, and hands over the finished result with a short answer first. Never sends, buys or submits anything for you.",
+        "developerName": "Officiel-TinkerThink",
+        "category": "Productivity",
+        "defaultPrompt": "Use Done For You to "
+      }
+    }
+  }
+}

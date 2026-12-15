@@ -1,8 +1,8 @@
 # Done For You
 
-**Ask Claude for something in plain words. Get back the finished thing, already checked.**
+**Ask Claude or ChatGPT for something in plain words. Get back the finished thing, already checked.**
 
-Done For You is a free add-on (a "plugin") for Claude. It is made for people who are not technical and who are tired of a chatbot that only chats. Instead of giving you tips on how to write the letter, it writes the letter. Instead of listing things to consider, it compares the options and tells you which one to pick and why.
+Done For You is a free add-on (a "plugin") for Claude, with a version for ChatGPT and Codex. It is made for people who are not technical and who are tired of a chatbot that only chats. Instead of giving you tips on how to write the letter, it writes the letter. Instead of listing things to consider, it compares the options and tells you which one to pick and why.
 
 Behind the scenes, Claude works like a small team:
 - it decides how big your job is (a quick answer, a few pages, or a full report),
@@ -33,6 +33,17 @@ If your organisation does not allow adding marketplaces, ask the person who set 
 claude plugin marketplace add Officiel-TinkerThink/general-agentic
 claude plugin install done-for-you@everyday-ai-plugins
 ```
+
+### In ChatGPT or Codex (OpenAI)
+The same plugin also comes in an OpenAI version, with the helpers running on OpenAI's GPT-6 Luna model.
+
+- **ChatGPT desktop app or Codex app:** add the marketplace `Officiel-TinkerThink/general-agentic` (in Codex: `codex plugin marketplace add Officiel-TinkerThink/general-agentic`), restart the app, open the **Plugins Directory**, choose **Everyday AI Plugins** and install **Done For You**.
+- **ChatGPT for a company workspace:** an admin can import it under **Admin > Plugins** from this GitHub repo.
+- **Optional, Codex only:** copy the three files in `openai/done-for-you/codex-agents/` into your `~/.codex/agents/` folder. This gives the helpers fixed names. Without it, the plugin still starts the same helpers on GPT-6 Luna by itself.
+
+In a plain ChatGPT chat there are no helpers, so ChatGPT does the research and the checking itself, step by step, like a plain Claude chat does.
+
+*The OpenAI version was built and checked for format here, but not yet tried inside ChatGPT or Codex.*
 
 ### Good to know
 - In **Cowork** and **Claude Code**, Claude can use the full team (researchers, critic, fact-checker) and save Word, Excel and PowerPoint files to your folder.
@@ -89,7 +100,9 @@ These are real requests we tested it on, with what came back.
 ---
 
 ## For the person maintaining this
-- Plugin files: `plugins/done-for-you/` (skills in `skills/`, helpers in `agents/`).
+- Claude plugin files: `plugins/done-for-you/` (skills in `skills/`, helpers in `agents/`, on the newest Haiku).
+- OpenAI version: `openai/done-for-you/`, built from the Claude version. After any change to the Claude version, run `python3 scripts/build_openai.py`. To move the helpers to a newer Luna model, change `LUNA_MODEL` at the top of that script and run it again.
+- Upload files: `dist/done-for-you.zip` (Claude) and `dist/done-for-you-openai.zip` (OpenAI).
 - How it was designed and the research behind it: `docs/RESEARCH-NOTES.md`.
 - Test cases, scoring rubric and results of every round: `evals/` (start with `evals/log.md`).
 - Check the plugin after any change: `claude plugin validate ./plugins/done-for-you`

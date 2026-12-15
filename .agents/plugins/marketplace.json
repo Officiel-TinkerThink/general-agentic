@@ -1,0 +1,20 @@
+{
+  "name": "everyday-ai-plugins",
+  "interface": {
+    "displayName": "Everyday AI Plugins"
+  },
+  "plugins": [
+    {
+      "name": "done-for-you",
+      "source": {
+        "source": "local",
+        "path": "./openai/done-for-you"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
