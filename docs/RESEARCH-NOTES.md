@@ -25,3 +25,19 @@ Three rounds on seven realistic requests (work requests from a drug distribution
 3. Writing in the language of the people who will use the result, with a line saying so.
 4. Checking that a rule is the newest version and that its wording matches the draft (the cold-chain test turned on a 2025 regulation replacing a 2019 one).
 5. Acting on problems it flags (a partial month, holiday prices) instead of only mentioning them.
+
+## Version 0.4: manager-level team jobs
+The owner's feedback was that the first tests were toy jobs. The people this is for are
+managers who want a real piece of work done (an impact analysis, a market entry, a vendor
+choice, a board brief) and a report they can forward. Two design choices came from that:
+- **A free-flowing lead, not a pipeline.** Anthropic's write-up of its multi-agent research
+  system describes a lead that plans, delegates, and decides from results what to do next,
+  rather than a fixed chain. The owner asked for the same: the lead chooses the next step
+  each time. The playbook gives it a menu of moves and judgment rules (start from the data
+  if there is data; get the official text of a rule first; research again only for the
+  gaps a review names), plus a stop rule, not an order of steps.
+- **The person sets the amount of reviewing.** "Review it 5 times", "until it's done" or
+  nothing (3). Unlimited has a cap of 10 rounds, and the lead also stops if the same
+  problems come back twice and research can't settle them, so it can't loop forever.
+The writer and reviewer were added as separate roles so drafting and final checking are
+done with fresh eyes, as with a human team. Results are in `evals/manager/log.md`.

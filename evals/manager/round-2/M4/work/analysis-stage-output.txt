@@ -1,0 +1,13 @@
+user-months first 12 months: 240 stage1: 60
+Odoo             low    stage1 Rp0.91 M | first-12-months (ramped) Rp1.97 M
+Odoo             likely stage1 Rp1.26 M | first-12-months (ramped) Rp2.55 M
+Odoo             high   stage1 Rp1.84 M | first-12-months (ramped) Rp3.51 M
+SAP B1+Produmex  low    stage1 Rp0.88 M | first-12-months (ramped) Rp2.14 M
+SAP B1+Produmex  likely stage1 Rp1.40 M | first-12-months (ramped) Rp3.19 M
+SAP B1+Produmex  high   stage1 Rp2.10 M | first-12-months (ramped) Rp4.69 M
+D365             low    stage1 Rp1.97 M | first-12-months (ramped) Rp4.18 M
+D365             likely stage1 Rp3.63 M | first-12-months (ramped) Rp6.94 M
+D365             high   stage1 Rp5.84 M | first-12-months (ramped) Rp10.62 M
+HashMicro        low    stage1 Rp0.20 M | first-12-months Rp0.69 M
+HashMicro        likely stage1 Rp0.32 M | first-12-months Rp0.89 M
+HashMicro        high   stage1 Rp0.53 M | first-12-months Rp1.24 M

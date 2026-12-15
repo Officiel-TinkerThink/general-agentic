@@ -1,0 +1,12 @@
+**Question:** What policy tailwinds/headwinds (local content, government buying) and payment conditions affect a new device distributor?
+
+**Answer in brief:** Government buying is being steered to locally made devices (Inpres 2/2022; procurement priority for domestic products; e-catalogue import share cut from 92% to 52%), but local production is mostly low-tech (gloves, syringes, tubing); mid/high-tech is still imported. Hospital cash flow is the main headwind: 63.4% of private hospitals delayed paying drug and device distributors in 2026 (ARSSI survey).
+
+**Findings:**
+- Imported devices were ~88% of alkes transactions before current measures; substitution of up to 30% of imported transactions cited (achieved vs target unclear). Kemenkes Ditjen Farmalkes news, 30 Apr 2026. [farmalkes.kemkes.go.id](https://farmalkes.kemkes.go.id/2026/04/perkuat-kemandirian-nasional-kemenkes-dorong-penggunaan-alat-kesehatan-dalam-negeri-melalui-seminar-dan-business-matching-di-bali/). Medium.
+- DG Pharmaceuticals and Medical Devices (Nov 2026): ~2,500 device types needed, ~600 made domestically, mostly low-tech (gloves, syringes, tubing); Inpres 2/2022 "Bangga Buatan Indonesia"; procurement prioritises domestic products; domestic products identified by "AKD" in the permit number; health spending ~60% public / 40% private; 66 new regional hospitals (RSUD) planned. [Koran Jakarta, 17 Nov 2026](https://koran-jakarta.com/2026-11-17/kemenkes-perkuat-produksi-alat-kesehatan-secara-domestik). Medium-high.
+- e-catalogue import share fell from 92% to 52% after 2022 regulation (trade.gov, Nov 2025). Medium.
+- BPJS must pay hospital claims within 15 calendar days of complete documents; 2025 average 13.6 days; government Rp20 tn injection to BPJS to pay claims; BPJS denies default. [Bisnis.com, 14 Oct 2026](https://finansial.bisnis.com/read/20261014/215/2012562/viral-isu-tunggakan-klaim-rumah-sakit-bpjs-kesehatan-tegaskan-tak-ada-gagal-bayar). High.
+- ARSSI 2026 survey: >70% of private hospitals had cash-flow shocks; 63.4% delayed payments for drugs and medical devices to distributors; 56.7% postponed maintenance of essential equipment; pending claims average 13.7%; 2,084 of 3,170 BPJS partner hospitals are private (Nov 2025). [RMOL opinion column citing ARSSI, 13 Oct 2026](https://rmol.id/read/2026/10/13/724865/napas-tersengal-rumah-sakit-swasta). Medium (secondary citation of survey).
+
+**Gaps:** Exact procurement regulation and TKDN thresholds for devices not confirmed; days of payment delay to distributors not quantified.

@@ -96,9 +96,14 @@ Conclusion: scores have levelled off. Every case passes in plain-chat mode, most
 Ranges show different graders' scores for the same reply.
 
 ## Version 0.3.1: helper agents on Haiku
-At Bornok's request, the researcher, critic and fact-checker agents now set `model: haiku`, which follows the newest Haiku on the Anthropic API (Haiku 5.5 as of December 2026). Not retested: this build environment cannot run Haiku (no signed-in Claude Code, and its own helpers run on larger models only). The plain-chat results above do not use helper agents, so they are unaffected. Full-mode quality on Haiku helpers is untested.
+At the owner's request, the researcher, critic and fact-checker agents now set `model: haiku`, which follows the newest Haiku on the Anthropic API (Haiku 5.5 as of December 2026). Not retested: this build environment cannot run Haiku (no signed-in Claude Code, and its own helpers run on larger models only). The plain-chat results above do not use helper agents, so they are unaffected. Full-mode quality on Haiku helpers is untested.
 
 ## OpenAI version (built from version 0.3.1)
 `openai/done-for-you/` is generated from the Claude version by `scripts/build_openai.py`: same eight skills, plus the researcher, critic and fact-checker as helper instructions. Helpers run on `gpt-6-luna`, OpenAI's newest efficient model as of December 2026. OpenAI plugins can hold skills but not agents, so the skills start the helpers on Luna themselves; optional Codex agent files are in `codex-agents/`.
 
 Checks: all JSON and TOML files parse; skill descriptions are under 1,024 characters; no Claude-only wording is left. Codex itself could not be installed in this build environment, and GPT-6 Luna could not be run, so the OpenAI version has not been tried inside ChatGPT or Codex. One simulated ChatGPT-chat run (S2, cold-chain memo) followed the converted skills correctly; its trace led to two fixes: a short summary of each helper inside the skills, in case the helper files cannot be opened, and a fallback model if Luna is unavailable.
+
+## Manager-level tests (v0.4)
+A harder test set for the team report job, with its own rubric and log: `evals/manager/`.
+Summary: 5 jobs, all pass in round 1 (28-31 of 35); after fixes, the three weakest were
+re-run and graded blind against round 1 (89 -> 95 of 105); scores levelled at about 30-33.

@@ -1,0 +1,27 @@
+Scanners (48 x Rp10.25 juta): Rp0.49 M
+
+D365 SCM
+  low    users= 48 annual sub Rp2.23 M | impl Rp2.76 M | year-1 Rp5.48 M | 5-yr Rp14.38 M | 5-yr per wh/yr Rp0.24 M
+  likely users= 60 annual sub Rp2.78 M | impl Rp5.52 M | year-1 Rp8.80 M | 5-yr Rp19.93 M | 5-yr per wh/yr Rp0.33 M
+  high   users= 96 annual sub Rp4.45 M | impl Rp9.20 M | year-1 Rp14.15 M | 5-yr Rp31.96 M | 5-yr per wh/yr Rp0.53 M
+
+SAP B1 + Produmex
+  low    users= 48 annual sub Rp1.31 M | impl Rp1.10 M | year-1 Rp2.91 M | 5-yr Rp8.14 M | 5-yr per wh/yr Rp0.14 M
+  likely users= 60 annual sub Rp2.58 M | impl Rp1.84 M | year-1 Rp4.92 M | 5-yr Rp15.25 M | 5-yr per wh/yr Rp0.25 M
+  high   users= 96 annual sub Rp6.89 M | impl Rp2.76 M | year-1 Rp10.14 M | 5-yr Rp37.71 M | 5-yr per wh/yr Rp0.63 M
+
+Odoo Enterprise
+  low    users= 48 annual sub Rp0.43 M | impl Rp1.29 M | year-1 Rp2.21 M | 5-yr Rp3.93 M | 5-yr per wh/yr Rp0.07 M
+  likely users= 60 annual sub Rp0.56 M | impl Rp1.84 M | year-1 Rp2.89 M | 5-yr Rp5.14 M | 5-yr per wh/yr Rp0.09 M
+  high   users= 96 annual sub Rp0.90 M | impl Rp2.76 M | year-1 Rp4.16 M | 5-yr Rp7.77 M | 5-yr per wh/yr Rp0.13 M
+
+HashMicro
+  low    users= 48 annual sub Rp0.06 M | impl Rp0.15 M | year-1 Rp0.70 M | 5-yr Rp0.94 M | 5-yr per wh/yr Rp0.02 M
+  likely users= 60 annual sub Rp0.12 M | impl Rp0.30 M | year-1 Rp0.91 M | 5-yr Rp1.39 M | 5-yr per wh/yr Rp0.02 M
+  high   users= 96 annual sub Rp0.30 M | impl Rp0.50 M | year-1 Rp1.29 M | 5-yr Rp2.49 M | 5-yr per wh/yr Rp0.04 M
+
+Break-even write-off cut needed per warehouse per year (likely case), as % of stock if stock per warehouse = Rp10 miliar:
+  D365 SCM: Rp332 juta per wh/yr -> 3.32 pp of Rp10 miliar stock
+  SAP B1 + Produmex: Rp254 juta per wh/yr -> 2.54 pp of Rp10 miliar stock
+  Odoo Enterprise: Rp86 juta per wh/yr -> 0.86 pp of Rp10 miliar stock
+  HashMicro: Rp23 juta per wh/yr -> 0.23 pp of Rp10 miliar stock

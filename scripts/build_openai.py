@@ -21,22 +21,26 @@ HELPERS = {  # Claude agent file -> OpenAI helper name
     "researcher": "done_for_you_researcher",
     "critic": "done_for_you_critic",
     "fact-checker": "done_for_you_fact_checker",
+    "writer": "done_for_you_writer",
+    "reviewer": "done_for_you_reviewer",
 }
 
 HELPER_SECTION = f"""
 ## Helpers on OpenAI (Codex and ChatGPT)
 
-This skill names three helpers: the researcher, the critic and the fact-checker. Their full instructions are in the files `helpers/researcher.md`, `helpers/critic.md` and `helpers/fact-checker.md` at the top of this plugin's folder.
+This plugin has five helpers: the researcher, the writer, the critic, the fact-checker and the reviewer. Their full instructions are in `helpers/researcher.md`, `helpers/writer.md`, `helpers/critic.md`, `helpers/fact-checker.md` and `helpers/reviewer.md` at the top of this plugin's folder. Use the ones this skill names.
 
-- **If custom agents named `{HELPERS['researcher']}`, `{HELPERS['critic']}` and `{HELPERS['fact-checker']}` exist** (Codex, after the optional agent files are installed), spawn those by name. They are set to the `{LUNA_MODEL}` model.
+- **If custom agents with these names exist** (`{HELPERS['researcher']}`, `{HELPERS['writer']}`, `{HELPERS['critic']}`, `{HELPERS['fact-checker']}`, `{HELPERS['reviewer']}`) (Codex, after the optional agent files are installed), spawn those by name. They are set to the `{LUNA_MODEL}` model.
 - **Otherwise, if you can spawn subagents** (Codex), spawn a subagent for each helper with model `{LUNA_MODEL}` and reasoning effort `{LUNA_EFFORT}`, and give it the matching helper file's instructions plus its task.
-- Spawn the researchers together so they run in parallel, and the critic and fact-checker together.
+- Spawn the researchers together so they run in parallel, and the critic with the fact-checker or reviewer together.
 - **If you cannot spawn subagents** (for example in a ChatGPT chat), do each helper's job yourself, one after another, following its instructions as closely as you can.
 - **If `{LUNA_MODEL}` is not available**, use the smallest fast model you are offered and say nothing about it to the person.
 
 If the helper files cannot be opened, here is what each helper does:
 - **Researcher:** answers one sub-question. Search broad, then narrow; open primary and official sources; check dates; cross-check key facts; 5 to 15 searches. Returns: answer in brief, findings with source and date and confidence, conflicts, gaps, best sources.
 - **Critic:** reads the draft as the person who asked. Checks it delivers the actual thing, covers every part and the common case, states key assumptions, acts on problems it flags, stays within length, reads easily, and does small extras instead of offering them. Returns PASS or REVISE with must-fix and should-fix lists, the likely follow-up question, and research still needed.
+- **Writer:** writes or revises the report in the work folder from the brief, state, analysis and research notes, only from that evidence, recommendation first, numbers consistent, `[GAP: ...]` where evidence is missing; revises only the sections named and saves the next draft version. Returns the file, sections changed and gaps, under 120 words.
+- **Reviewer:** the last check on a team report. Checks up to about 15 key claims against sources, redoes the sums, checks numbers match across the report and the summary matches the body, and judges whether it can be forwarded with no edits. Saves `reviews/reviewer-rN.md`; returns READY or NOT READY with must-fix items.
 - **Fact-checker:** checks up to about 20 claims the person will act on against their sources, compares rule paraphrases with the rule's own words, checks the rule is the newest version, and redoes every calculation. Returns wrong, unsupported and confirmed claims with corrections.
 
 If a rule's wording is found only on an unofficial site, use it, name the site, and mark the wording as not confirmed against the official text.
@@ -61,8 +65,17 @@ def convert_body(body):
     reps = [
         ("Use the `done-for-you:researcher` agent.", "Use the researcher helper (see \"Helpers on OpenAI\" below)."),
         ("`done-for-you:researcher` agents", "researcher helpers"),
+        ("`done-for-you:researcher`", "the researcher helper"),
         ("`done-for-you:critic`", "the critic helper"),
         ("`done-for-you:fact-checker`", "the fact-checker helper"),
+        ("`done-for-you:writer`", "the writer helper"),
+        ("`done-for-you:reviewer`", "the reviewer helper"),
+        ("If you cannot start helpers (for example in plain chat)", "If you cannot spawn subagents (for example in a ChatGPT chat)"),
+        ("In plain chat, put it in\n  an artifact if available", "In a ChatGPT chat, put it in\n  a canvas if available"),
+        ("Without files (plain chat)", "Without files (a ChatGPT chat)"),
+        ("a Word file if a Word/docx skill is available", "a Word file if you can make one"),
+        ("a Word file if a docx skill is available", "a Word file if you can make one"),
+        ("Word file if a docx skill is available", "Word file if you can make one"),
         ("The helper agents are set to run on the latest Haiku model; start them as defined and do not pass a different model.",
          f"The helpers run on the `{LUNA_MODEL}` model."),
         ("(they run on the latest Haiku; do not pass another model)", f"(on the `{LUNA_MODEL}` model)"),
@@ -115,6 +128,7 @@ You can simply ask. To pick a kind of job yourself, name it (in Codex you can ty
 
 | Name | What you get | Try asking |
 |---|---|---|
+| `report` | A finished report for your boss or board: researched, written and checked by a team | "What does the new BPOM distribution rule mean for our 12 branches? Report for the CEO." |
 | `do` | Anything: the finished result | "Turn these meeting notes into an action list with names and dates" |
 | `research` | A short report with sources and what it means for you | "Research the new rules for selling vitamins online in Indonesia" |
 | `write` | An email, letter, memo or proposal, ready to send | "Write a polite reply to this customer complaint" (paste it) |
@@ -124,6 +138,8 @@ You can simply ask. To pick a kind of job yourself, name it (in Codex you can ty
 | `analyze-data` | Plain-language answers from your spreadsheet | "Which products sold less this month?" (attach the file) |
 
 **How much effort:** I size the work to your request. Add **"quick"** for a fast answer or **"take your time"** / **"deep"** for a thorough job.
+
+**How much checking (reports):** a report is reviewed 3 times by default. Say **"review it 5 times"** or **"keep reviewing until it's done"** to change that.
 
 **What I won't do on my own:** send emails, buy, book, sign or submit anything. I prepare it, you press the button.
 """
@@ -164,7 +180,7 @@ def main():
         "extensions": {"com.openai": {"interface": {
             "displayName": "Done For You",
             "shortDescription": "Ask in plain words, get the finished result, already checked.",
-            "longDescription": "For people who are not technical. Sizes the job, researches with sources, has a critic and a fact-checker review the work, fixes what they find, and hands over the finished result with a short answer first. Never sends, buys or submits anything for you.",
+            "longDescription": "For people who are not technical. Sizes the job, researches with sources, runs bigger reports as a team (researchers, writer, critic, reviewer) led by an orchestrator that picks each next step, fixes what the reviews find, and hands over the finished result with a short answer first. Never sends, buys or submits anything for you.",
             "developerName": "Officiel-TinkerThink",
             "category": "Productivity",
             "defaultPrompt": "Use Done For You to "}}},
@@ -174,7 +190,7 @@ def main():
     (OUT / "README.md").write_text(
         "# done-for-you (OpenAI version)\n\n"
         "Built from the Claude version in `plugins/done-for-you` by `scripts/build_openai.py`. Do not edit these files by hand; edit the Claude version and rebuild.\n\n"
-        f"- Skills: the same eight as the Claude version.\n- Helpers: researcher, critic and fact-checker, run on `{LUNA_MODEL}`.\n"
+        f"- Skills: the same nine as the Claude version, including `report`, the team job.\n- Helpers: researcher, writer, critic, fact-checker and reviewer, run on `{LUNA_MODEL}`.\n"
         "- `codex-agents/`: optional Codex custom agent files. OpenAI plugins cannot ship agents yet, so copy these into `~/.codex/agents/` to give the helpers fixed names. Without them, the skills spawn helpers with the same model and instructions.\n")
     mk = ROOT / ".agents" / "plugins"
     mk.mkdir(parents=True, exist_ok=True)

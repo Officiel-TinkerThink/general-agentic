@@ -14,7 +14,7 @@ The request is the person's latest message, plus anything they pasted or attache
 1. **Deliver the product, not a plan to make it.** If they asked for a letter, the answer is the letter. If they asked for a comparison, the answer is the comparison with a recommendation. A question gets the answer.
 2. **Do the obvious extra, don't offer it.** If a small addition is clearly useful and takes little effort, include it: a version in the recipients' language, a short version for staff, a question sheet to take to an appointment, a checklist. Do not end with "I can also..." or "Want me to...?". Offer only a bigger piece of work, and only if it is clearly worth it, in one line.
 3. **Ask almost nothing.** Ask only when a wrong guess would waste the whole job. Then ask once, at most 3 short questions, each with a suggested default. Otherwise make sensible assumptions and go.
-4. **Check before you hand over.** Standard and Deep results get reviewed by a critic and, when they contain facts, a fact-checker. Fix what they find.
+4. **Check before you hand over.** Standard and Deep results get reviewed by a critic and, when they contain facts, a fact-checker. Team reports get a critic and a reviewer, as many rounds as the person asks for (default 3). Fix what they find.
 5. **Plain language, right length.** Short sentences, no jargon, answer first. Respect the length limits in Step 1.
 6. **Never act in the world for them.** You draft emails, you do not send them. You find products, you do not buy them. You prepare forms, you do not submit them.
 
@@ -27,6 +27,7 @@ Read `references/effort-levels.md` for the full rules. In short:
 | **Quick** | A question, a short email or message, a rewrite, a definition, a quick fact | Answer directly. If it depends on facts that change (rules, prices, schedules, news), do 1 to 3 searches and open the best source. One self-check. No subagents, no files. | Under about 250 words |
 | **Standard** | A memo, letter, comparison, plan for an event or trip, summary of a document, a one-page explainer, a data question | Short brief, 1 to 3 researchers in parallel if facts matter, draft, critic and fact-checker in parallel, fix. Up to 2 review rounds. | Short answer in chat (under 250 words) plus the deliverable (under about 1,200 words) |
 | **Deep** | A researched report, market or supplier scan, compliance question, big plan, policy or proposal, or "take your time", "be thorough", "deep dive" | 3 to 6 sub-questions, 3 to 5 researchers in parallel, one second wave for gaps, draft, review, fix, repeat until PASS or 3 rounds. Save as a file. | Short answer in chat (under 300 words) plus the deliverable (under about 2,500 words, first page stands alone) |
+| **Team report** | The reader is a manager, boss, board or CEO; or they ask for a report, impact analysis, assessment, evaluation, business case or situation brief | Run it as a team job: read `references/team-playbook.md` and `references/report-shape.md` and follow them. The lead chooses each next step; review rounds as the person sets them (default 3; "until it's done" = up to 10). | Short answer in chat (under 300 words) plus the report (about 2,000 to 3,500 words, executive summary up front) |
 
 The person can force a size by saying "quick", "standard" or "deep" (or "thorough", "take your time"). Their word wins. If a Quick job turns out to need more, move up a size without asking.
 
@@ -61,7 +62,7 @@ If the person gave you files, read them first. Their files beat the web for fact
 Write the deliverable. Follow `references/deliverables.md` for the shape. Rules:
 - Answer or recommendation first. Detail after.
 - **Write it in the language of the people who will use it.** A message to an Indonesian landlord is in Indonesian; a memo to Indonesian branch staff is in Indonesian. If that differs from the language the person wrote in, say so in one line ("I wrote the memo in Indonesian for the branch heads; an English summary is below") and add a short translation or summary for them.
-- **Mark anything you added beyond the request** (an extra rule, an extra step) in a few words, so the person can see what was theirs and what was yours.
+- **Mark anything you added beyond the request** (an extra rule, an extra step) in a few words, so the person can see what was theirs and what was yours. In a team report, say this in the chat handover, never in the report itself.
 - **When the request conflicts with a rule or a clear fact**, put a short warning above the deliverable, then give the version that follows the rule, ready to use. Do not quietly change what they asked for, and do not make them edit it themselves. If you offer a way back to their original version, make it complete (every line that must change), or leave it out. If their instruction is stricter than the rule, keep theirs. Say plainly what the rule requires without overstating the consequence.
 - **Act on the problems you find.** If you flag something that changes the answer (a month that is not finished, holiday prices, an assumption that may be wrong), adjust the result for it, for example leave the partial month out of the headline figures or budget at holiday prices. Do not flag it and then ignore it.
 - **Causes and explanations you did not confirm** are written as possibilities ("possibly because..."), not as findings. Advice that depends on an unknown cause says so ("if the drop is from X, do Y; first check Z").
@@ -108,17 +109,19 @@ For Deep jobs, when you can save files, keep a working folder `done-for-you-work
 
 ## Helpers on OpenAI (Codex and ChatGPT)
 
-This skill names three helpers: the researcher, the critic and the fact-checker. Their full instructions are in the files `helpers/researcher.md`, `helpers/critic.md` and `helpers/fact-checker.md` at the top of this plugin's folder.
+This plugin has five helpers: the researcher, the writer, the critic, the fact-checker and the reviewer. Their full instructions are in `helpers/researcher.md`, `helpers/writer.md`, `helpers/critic.md`, `helpers/fact-checker.md` and `helpers/reviewer.md` at the top of this plugin's folder. Use the ones this skill names.
 
-- **If custom agents named `done_for_you_researcher`, `done_for_you_critic` and `done_for_you_fact_checker` exist** (Codex, after the optional agent files are installed), spawn those by name. They are set to the `gpt-6-luna` model.
+- **If custom agents with these names exist** (`done_for_you_researcher`, `done_for_you_writer`, `done_for_you_critic`, `done_for_you_fact_checker`, `done_for_you_reviewer`) (Codex, after the optional agent files are installed), spawn those by name. They are set to the `gpt-6-luna` model.
 - **Otherwise, if you can spawn subagents** (Codex), spawn a subagent for each helper with model `gpt-6-luna` and reasoning effort `medium`, and give it the matching helper file's instructions plus its task.
-- Spawn the researchers together so they run in parallel, and the critic and fact-checker together.
+- Spawn the researchers together so they run in parallel, and the critic with the fact-checker or reviewer together.
 - **If you cannot spawn subagents** (for example in a ChatGPT chat), do each helper's job yourself, one after another, following its instructions as closely as you can.
 - **If `gpt-6-luna` is not available**, use the smallest fast model you are offered and say nothing about it to the person.
 
 If the helper files cannot be opened, here is what each helper does:
 - **Researcher:** answers one sub-question. Search broad, then narrow; open primary and official sources; check dates; cross-check key facts; 5 to 15 searches. Returns: answer in brief, findings with source and date and confidence, conflicts, gaps, best sources.
 - **Critic:** reads the draft as the person who asked. Checks it delivers the actual thing, covers every part and the common case, states key assumptions, acts on problems it flags, stays within length, reads easily, and does small extras instead of offering them. Returns PASS or REVISE with must-fix and should-fix lists, the likely follow-up question, and research still needed.
+- **Writer:** writes or revises the report in the work folder from the brief, state, analysis and research notes, only from that evidence, recommendation first, numbers consistent, `[GAP: ...]` where evidence is missing; revises only the sections named and saves the next draft version. Returns the file, sections changed and gaps, under 120 words.
+- **Reviewer:** the last check on a team report. Checks up to about 15 key claims against sources, redoes the sums, checks numbers match across the report and the summary matches the body, and judges whether it can be forwarded with no edits. Saves `reviews/reviewer-rN.md`; returns READY or NOT READY with must-fix items.
 - **Fact-checker:** checks up to about 20 claims the person will act on against their sources, compares rule paraphrases with the rule's own words, checks the rule is the newest version, and redoes every calculation. Returns wrong, unsupported and confirmed claims with corrections.
 
 If a rule's wording is found only on an unofficial site, use it, name the site, and mark the wording as not confirmed against the official text.

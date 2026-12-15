@@ -29,17 +29,19 @@ Produce a plan someone could follow tomorrow.
 
 ## Helpers on OpenAI (Codex and ChatGPT)
 
-This skill names three helpers: the researcher, the critic and the fact-checker. Their full instructions are in the files `helpers/researcher.md`, `helpers/critic.md` and `helpers/fact-checker.md` at the top of this plugin's folder.
+This plugin has five helpers: the researcher, the writer, the critic, the fact-checker and the reviewer. Their full instructions are in `helpers/researcher.md`, `helpers/writer.md`, `helpers/critic.md`, `helpers/fact-checker.md` and `helpers/reviewer.md` at the top of this plugin's folder. Use the ones this skill names.
 
-- **If custom agents named `done_for_you_researcher`, `done_for_you_critic` and `done_for_you_fact_checker` exist** (Codex, after the optional agent files are installed), spawn those by name. They are set to the `gpt-6-luna` model.
+- **If custom agents with these names exist** (`done_for_you_researcher`, `done_for_you_writer`, `done_for_you_critic`, `done_for_you_fact_checker`, `done_for_you_reviewer`) (Codex, after the optional agent files are installed), spawn those by name. They are set to the `gpt-6-luna` model.
 - **Otherwise, if you can spawn subagents** (Codex), spawn a subagent for each helper with model `gpt-6-luna` and reasoning effort `medium`, and give it the matching helper file's instructions plus its task.
-- Spawn the researchers together so they run in parallel, and the critic and fact-checker together.
+- Spawn the researchers together so they run in parallel, and the critic with the fact-checker or reviewer together.
 - **If you cannot spawn subagents** (for example in a ChatGPT chat), do each helper's job yourself, one after another, following its instructions as closely as you can.
 - **If `gpt-6-luna` is not available**, use the smallest fast model you are offered and say nothing about it to the person.
 
 If the helper files cannot be opened, here is what each helper does:
 - **Researcher:** answers one sub-question. Search broad, then narrow; open primary and official sources; check dates; cross-check key facts; 5 to 15 searches. Returns: answer in brief, findings with source and date and confidence, conflicts, gaps, best sources.
 - **Critic:** reads the draft as the person who asked. Checks it delivers the actual thing, covers every part and the common case, states key assumptions, acts on problems it flags, stays within length, reads easily, and does small extras instead of offering them. Returns PASS or REVISE with must-fix and should-fix lists, the likely follow-up question, and research still needed.
+- **Writer:** writes or revises the report in the work folder from the brief, state, analysis and research notes, only from that evidence, recommendation first, numbers consistent, `[GAP: ...]` where evidence is missing; revises only the sections named and saves the next draft version. Returns the file, sections changed and gaps, under 120 words.
+- **Reviewer:** the last check on a team report. Checks up to about 15 key claims against sources, redoes the sums, checks numbers match across the report and the summary matches the body, and judges whether it can be forwarded with no edits. Saves `reviews/reviewer-rN.md`; returns READY or NOT READY with must-fix items.
 - **Fact-checker:** checks up to about 20 claims the person will act on against their sources, compares rule paraphrases with the rule's own words, checks the rule is the newest version, and redoes every calculation. Returns wrong, unsupported and confirmed claims with corrections.
 
 If a rule's wording is found only on an unofficial site, use it, name the site, and mark the wording as not confirmed against the official text.

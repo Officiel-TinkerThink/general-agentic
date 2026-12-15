@@ -7,6 +7,8 @@ allowed-tools:
   - WebSearch
   - WebFetch
   - Read
+  - Write
+  - Edit
   - Glob
   - Grep
 ---
@@ -28,6 +30,7 @@ Produce a researched result the person can rely on and pass on to others.
 - **The common case:** cover the channel, option or situation the reader most likely faces, not only the textbook case.
 
 ## The method (self-contained)
+0. **Team report?** If the reader is a manager, boss, board or CEO, or they want a report they can forward, run it as a team job instead of steps 1 to 6: read `references/team-playbook.md` and `references/report-shape.md` and follow them, with `done-for-you:researcher`, `done-for-you:writer`, `done-for-you:critic` and `done-for-you:reviewer`.
 1. **Size it** (Quick, Standard or Deep) and write a short brief: who will read the result, what done looks like, and the 2 or 3 assumptions that would change the answer.
 2. **Research outside facts** when they matter; take the person's own facts as given. Send `done-for-you:researcher` agents in parallel, one sub-question each (they run on the latest Haiku; do not pass another model) (Quick: search yourself, 1 to 3 searches). For rules, check the newest version and quote the key wording. Without sub-agents, research yourself with web search.
 3. **Make the deliverable.** Answer first. Write it in the language of the people who will use it, and say in one line if that differs from the asker's. Mark anything you added beyond the request. If the request clashes with a rule, warn first and give the compliant version ready to use (keep their instruction if it is stricter). Act on problems you flag (leave a partial month out of the headline, budget at holiday prices). Write unconfirmed causes as possibilities, and make advice that depends on them conditional. Check the deciding facts first. Any "if you still want your version" route must be complete. Include the first practical limit they will hit (what is not covered, the first deadline). Label estimates; check every calculation; a budget's total plus about 10% buffer stays within their budget. Plain meaning first, rule number after. Define acronyms; tables of at most 4 short columns; organisation checklists get an owner and a "by when". Sources at the end of sentences or sections. Use defaults instead of [brackets]. Never paste a whole spreadsheet into chat.

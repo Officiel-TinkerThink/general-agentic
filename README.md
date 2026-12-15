@@ -11,6 +11,14 @@ Behind the scenes, Claude works like a small team:
 - a fact-checker checks the names, numbers, dates and rules,
 - Claude fixes what they found, then hands you the result with a short answer on top.
 
+For real work, like a report for your boss or board, it runs a full team led by a lead
+(an "orchestrator"): researchers, a writer, a critic and a reviewer. There is no fixed
+script. At each point the lead decides what the job needs next: more research, working
+out the numbers, a new draft, another review, or more research where the review found a
+gap. It stops when the critic and the reviewer are both satisfied, or when it has used the
+number of review rounds you allowed. You get one finished report with an executive summary
+on top.
+
 It never sends, buys, books, signs or submits anything for you. It prepares it, and you decide.
 
 ---
@@ -60,6 +68,7 @@ If you want to choose, type one of these at the start of your message:
 | Type | For | Example |
 |---|---|---|
 | `/do` | Anything | `/do turn these meeting notes into an action list with names and dates` |
+| `/report` | A finished report for your boss, CEO or board, done by the full team | `/report BPOM changed the CDOB rules. What does this mean for our 12 branches: what we must change, cost, time, and what to do first. Report for the CEO.` |
 | `/write` | Emails, letters, memos, messages | `/write a polite WhatsApp to my landlord that rent will be 3 days late` |
 | `/research` | Finding out the facts on something | `/research the rules for selling medicines online in Indonesia. Take your time.` |
 | `/decide` | Choosing between options | `/decide which laptop under 10 million rupiah is best for my son's school work` |
@@ -75,9 +84,23 @@ If you want to choose, type one of these at the start of your message:
 - Say **"take your time"** or **"be thorough"** for a full, researched report.
 - Say nothing and it chooses for you.
 
+### Tell it how much checking you want (reports)
+- Say nothing: the report is reviewed **up to 3 times**.
+- Say a number: **"review it 5 times"** means up to 5 rounds of review. It stops earlier
+  only if the critic and the reviewer both pass it. Say **"all 5 rounds"** to always run
+  every round.
+- Say **"keep reviewing until it's done"** (or "until it's perfect", "no limit"): it keeps
+  going until both pass, with a safety limit of 10 rounds so it can never run forever.
+- The short answer at the end always tells you which setting it used and how many rounds
+  ran.
+
 ### What you get back
 - **Small jobs:** just the answer or the piece of writing, ready to use.
 - **Bigger jobs:** a short answer first (what to do, what it assumed, anything it could not confirm), then the full document. In Cowork it saves the document as a file.
+- **Reports:** a Word file (or a clean document) of about 6 to 10 pages: an executive
+  summary on one page with the recommendation, key numbers, cost or impact as a range,
+  the decision needed and by when; then the options compared, the analysis, the plan,
+  the risks, what it could not confirm, and numbered sources.
 
 ---
 
@@ -88,6 +111,8 @@ These are real requests we tested it on, with what came back.
 - **"Write a memo to all branch heads: cold-chain products must be temperature-logged twice a day."** It wrote the memo in Indonesian for the branch heads, with a printable log sheet, and warned first that the current BPOM rule (Peraturan BPOM 20/2025) asks for at least three checks a day, so it set the memo to three.
 - **"My parents are 65 and 68 and only have BPJS. Should we add private health insurance? Which one?"** One recommended plan, why, the catches, a rough yearly cost labelled as an estimate, and a list of questions in Indonesian to ask the insurance agent.
 - **"Here is our sales file. Which products are slipping and what should we do?"** Four products slipping, by how much, what to do about each with a suggested owner and date, and a note that December is not finished yet so it was left out.
+- **"Our warehouses still run on spreadsheets. Recommend a warehouse management system for 12 warehouses; we must track batch and expiry and meet CDOB. Have it reviewed 5 times."** A 3,000-word report comparing real options on the same terms, with costs in rupiah built from sourced prices and stated assumptions, a phased rollout, and a staged budget ask. In review round 4 the reviewer caught an out-of-date exchange rate, so the lead re-ran the costs before finishing.
+- **"BPOM changed the CDOB rules. What does this mean for our 12 branches? Report for the CEO."** The lead researched the new rule four times before writing (the rule, fees, costs, certificate validity), then a per-branch cost range, a first-90-days plan and what the CEO needs to approve.
 - **"Plan a 4-day family trip to Yogyakarta, budget 8 million rupiah."** A day-by-day plan with trains, tickets, a cost table that stays within budget with some money spare, the dates to book, and backups for days when places are closed.
 
 ---
@@ -104,5 +129,6 @@ These are real requests we tested it on, with what came back.
 - OpenAI version: `openai/done-for-you/`, built from the Claude version. After any change to the Claude version, run `python3 scripts/build_openai.py`. To move the helpers to a newer Luna model, change `LUNA_MODEL` at the top of that script and run it again.
 - Upload files: `dist/done-for-you.zip` (Claude) and `dist/done-for-you-openai.zip` (OpenAI).
 - How it was designed and the research behind it: `docs/RESEARCH-NOTES.md`.
-- Test cases, scoring rubric and results of every round: `evals/` (start with `evals/log.md`).
+- Test cases, scoring rubric and results of every round: `evals/` (start with `evals/log.md`; the manager-report tests are in `evals/manager/`, see `evals/manager/log.md`).
+- How the team job works: `plugins/done-for-you/skills/report/references/team-playbook.md` (copied into `do`, `research` and `decide`; keep the copies the same). The review default (3) and safety cap (10) are set there.
 - Check the plugin after any change: `claude plugin validate ./plugins/done-for-you`

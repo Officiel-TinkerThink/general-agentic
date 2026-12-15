@@ -1,0 +1,14 @@
+**Question:** What could explain a Q2 2026 vaccine spike across hospitals, pharmacies and clinics, and will it recur in 2027?
+
+**Answer in brief:** Two Q2-timed demand drivers fit: (1) Hajj 2026 - meningococcal ACWY and polio vaccination are mandatory for pilgrims; regular quota ~203,000 across provinces; first departures 22 Apr 2026, wukuf 26 May 2026; (2) measles outbreaks in early 2026 (13 lab-confirmed outbreaks in 6 provinces by 1 Mar 2026) with a government MR campaign from March - but the government campaign uses its own stock via health offices/puskesmas (9.5 m doses central), so it would lift private demand only indirectly. Neither is confirmed as the cause of our spike; product/customer data would settle it.
+
+**Findings:**
+- Hajj 2026 mandatory vaccines: meningitis ACWY (>=10 days before departure) and one polio dose (4 weeks-12 months before). [Merdeka, 1 Apr 2026](https://www.merdeka.com/peristiwa/read/8097524/vaksinasi-wajib-calon-jemaah-haji-2026-kemenkes-tetapkan-syarat-baru-demi-kesehatan-prima). Confidence: high.
+- Hajj 2026 schedule: dormitory entry 21 Apr, first departure 22 Apr, wukuf 26 May, last return 1 Jul 2026; provincial quotas total 203,320 (sum of the published table; largest East Java 42,409, Central Java 34,122, West Java 29,643). [detikKalimantan, 6 Nov 2025](https://www.detik.com/kalimantan/berita/d-8197399/jadwal-ibadah-haji-ri-2026-dimulai-21-april-berakhir-1-juli). Confidence: high.
+- Measles: as of 1 Mar 2026, 21 suspected and 13 lab-confirmed outbreaks; MR immunisation for children starting early March 2026. [Koran Jakarta, 1 Mar 2026](https://koran-jakarta.com/2026-03-01/kemenkes-mulai-lakukan-imunisasi-campak-pekan-ini). Confidence: high.
+- MR stock 9.5 m doses central, 6.6 m distributed to health offices/puskesmas; ORI in 102 districts in 11 provinces. [Kemenkes, 7 Mar 2026](https://www.kemkes.go.id/eng/kemenkes-pastikan-stok-vaksin-mr-aman-dukung-percepatan-imunisasi-cegah-campak). Confidence: high.
+**Gaps:** Which of our vaccine SKUs/customers made the Q2 spike. Hajj 2027 dates not checked (Hajj moves ~11 days earlier each year, so pilgrim vaccination would fall around Feb-Apr 2027 - estimate).
+
+## Follow-up (after review round 1): Hajj 2027 timing
+- Hajj 2027: dormitory entry 10 Apr 2027; first departure 11 Apr 2027; wave I to Madinah 11-25 Apr, wave II to Jeddah 26 Apr-10 May; wukuf projected 15 May 2027; last return 20 Jun 2027. [Bisnis.com (Kabar24), "Jadwal Haji Tahun Depan Dimulai 11 April 2027", 31 Oct 2026](https://kabar24.bisnis.com/read/20261031/15/2017227/jadwal-haji-tahun-depan-dimulai-11-april-2027). Confidence: high (ministry schedule as reported).
+- So departures start 11 days earlier than 2026 (22 Apr). With meningitis vaccine due >=10 days before departure, the first pilgrims' vaccination falls in late March-early April 2027: some demand moves into late Q1, most stays in Q2.

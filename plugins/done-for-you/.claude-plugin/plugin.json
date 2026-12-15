@@ -1,7 +1,7 @@
 {
   "name": "done-for-you",
   "displayName": "Done For You",
-  "version": "0.3.1",
+  "version": "0.4.2",
   "description": "Ask in plain words and get a finished, checked result: reports, letters, plans, comparisons and data answers. A lead assistant sizes the job, sends researchers to the web, and has a critic and a fact-checker review the work before you see it.",
   "author": { "name": "Officiel-TinkerThink" },
   "keywords": ["research", "writing", "planning", "decisions", "non-technical", "productivity", "fact-check"]

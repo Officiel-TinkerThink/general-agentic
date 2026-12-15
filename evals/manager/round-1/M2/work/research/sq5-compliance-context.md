@@ -1,0 +1,7 @@
+**Question:** How strict is enforcement, how long is a certificate valid, and what are typical non-compliance rates?
+
+**Findings:**
+- CDOB certificate valid 5 years, renewable; renewal application 6-12 months before expiry; four certificate types incl. CCP and narcotics; fees Rp 7,000,000 per certificate (new or renewal), Rp 500,000 administrative change, Rp 5,000,000 adding office/warehouse; inspection within 20 days after complete application; CAPA up to 2 submissions x 40 working days; certificate issued within 14 days after inspection/CAPA approval. BBPOM Bandung supervised 310 PBF (2024 annual report), inspected 101; CDOB non-conformity found at 28.7% of distribution facilities. Free SMART CDOB assistance run by BBPOM Bandung, four intakes a year. [Farmaka 23(3) 2025, Unpad](https://journals.unpad.ac.id/farmaka/article/download/68985/pdf). Medium-high (peer-reviewed review of BBPOM reports; West Java only).
+- Sanctions (PerBPOM 20/2025 Pasal 6): written warning, temporary suspension of activities, revocation of CDOB certificate; recommendation to revoke business licence. See sq1 note. High.
+- Coolbox shipping qualification at a Bandung PBF: 18 L box with 4 ice packs held 2-8°C for about 18 h 38 min average; ~2 h pre-conditioning; Testo 174-T logger at 10-min intervals for 24 h. [Majalah Farmasetika 11(2) 2026](https://journals.unpad.ac.id/farmasetika/article/download/69913/27474). Medium.
+- BPOM 2025 annual distribution-supervision report could not be opened (site error); national non-conformity figures not confirmed.

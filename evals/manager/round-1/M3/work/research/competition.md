@@ -1,0 +1,13 @@
+**Question:** Who distributes medical devices in Indonesia today, and where is the gap for a mid-size PBF?
+
+**Answer in brief:** The field is fragmented (>2,000 licensed device distributors, 2025) but the big pharma distributors already carry devices alongside drugs: Kimia Farma Trading & Distribution (48 branches), Medela Potentia/Anugrah Argon Medica (alkes sales Rp394.5 bn in Q1 2026, ~10% of sales), and Enseval (Kalbe group). Specialists own capital equipment (e.g. Esa Medika, 200+ hospitals, its own factories). Multinationals often use their own subsidiaries or exclusive distributors (e.g. DKSH; not researched in depth).
+
+**Findings:**
+- Medela Potentia Tbk (MDLA), Q1 2026 (3 months to 31 Mar 2026): net sales Rp4.03 tn; pharma Rp3.26 tn; medical devices Rp394.5 bn (9.8% of sales); health products Rp380.2 bn; 15 branches in 13 cities; exploring strategic partnerships in the device business. [Republika, 12 May 2026](https://ekonomi.republika.co.id/berita/texf4i522/distribusi-farmasi-dan-alat-kesehatan-masih-tumbuh-di-tengah-tekanan-ekonomi). High.
+- Kimia Farma Trading & Distribution (state-owned group): distributes pharma and medical devices; 48 branch offices and a national distribution centre; regular and institutional (government) channels. [Kimia Farma website](https://www.kimiafarma.co.id/en/kimia-farma-trading-distribution), retrieved Dec 2026. High.
+- Enseval Putera Megatrading (EPMT, Kalbe group): 9M 2025 net sales Rp24.43 tn, gross margin ~10.0%, operating margin ~3.2%, net margin ~2.5% (calculated). Division breakdown does not show devices separately. [BCA Sekuritas/IQPlus, 27 Oct 2025](https://bcasekuritas.co.id/latest-news/news/laba-bersih-enseval-epmt-tumbuh-308-jadi-rp60342-miliar-di-kuartal-iii-2025). High (financials); devices role not confirmed.
+- Esa Medika Mandiri (EMMI, recently listed): capital equipment (OR, ICU, ventilators, anaesthesia), >200 hospitals, 2 CPAKB factories (Solo, Cikupa), 4 regional offices; wins government/IsDB hospital projects. [Bisnis.com, 11 Jun 2026](https://market.bisnis.com/read/20260611/192/1980122/esa-medika-layani-200-rumah-sakit-bidik-pertumbuhan-bisnis-alkes). High.
+- APL (Anugerah Pharmindo Lestari): reaches 67,000 health facilities in 434 cities; partners described as pharma companies; device activity not stated. [APL about page](https://aplcare.com/en/about). Medium.
+- >2,000 alkes distributors, 240 producers (2025), Kemenkes via Katadata (see market.md). High.
+
+**Gaps:** No market-share data per distributor. DKSH, Indofarma, Itama Ranoraya, Merapi Utama not checked. Device gross margins for distributors not found.

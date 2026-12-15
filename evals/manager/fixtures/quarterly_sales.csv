@@ -1,0 +1,385 @@
+quarter,region,channel,category,revenue_idr,units,gross_margin_idr
+2026-Q1,Jabodetabek,Hospital,Branded Rx,3929533106,46229,402064648
+2026-Q1,Jabodetabek,Hospital,Generic Rx,3654336410,42992,233929086
+2026-Q1,Jabodetabek,Hospital,OTC,2408611681,109482,351586655
+2026-Q1,Jabodetabek,Hospital,Vaccines,573479935,6746,34459967
+2026-Q1,Jabodetabek,Pharmacy,Branded Rx,3051998611,35905,331264555
+2026-Q1,Jabodetabek,Pharmacy,Generic Rx,2756118362,32424,177135678
+2026-Q1,Jabodetabek,Pharmacy,OTC,1905507684,86613,304510730
+2026-Q1,Jabodetabek,Pharmacy,Vaccines,461942494,5434,26182377
+2026-Q1,Jabodetabek,Clinic,Branded Rx,1620389316,19063,194203006
+2026-Q1,Jabodetabek,Clinic,Generic Rx,1451102825,17071,99478216
+2026-Q1,Jabodetabek,Clinic,OTC,1005720490,45714,137177741
+2026-Q1,Jabodetabek,Clinic,Vaccines,248603243,2924,14288549
+2026-Q1,Jabodetabek,E-pharmacy,Branded Rx,462924244,5446,47029136
+2026-Q1,Jabodetabek,E-pharmacy,Generic Rx,423726415,4985,31536164
+2026-Q1,Jabodetabek,E-pharmacy,OTC,278804920,12672,42503254
+2026-Q1,Jabodetabek,E-pharmacy,Vaccines,73000177,858,4268231
+2026-Q1,West Java,Hospital,Branded Rx,2813368450,33098,282409744
+2026-Q1,West Java,Hospital,Generic Rx,2409019495,28341,158714448
+2026-Q1,West Java,Hospital,OTC,1710307195,77741,252830897
+2026-Q1,West Java,Hospital,Vaccines,412194181,4849,25154868
+2026-Q1,West Java,Pharmacy,Branded Rx,2229513300,26229,235425176
+2026-Q1,West Java,Pharmacy,Generic Rx,2075346903,24415,151056038
+2026-Q1,West Java,Pharmacy,OTC,1309606571,59527,199364959
+2026-Q1,West Java,Pharmacy,Vaccines,336846603,3962,21727162
+2026-Q1,West Java,Clinic,Branded Rx,1145697872,13478,120681662
+2026-Q1,West Java,Clinic,Generic Rx,1056401625,12428,68299451
+2026-Q1,West Java,Clinic,OTC,666497854,30295,105116194
+2026-Q1,West Java,Clinic,Vaccines,162153340,1907,9707724
+2026-Q1,West Java,E-pharmacy,Branded Rx,320517364,3770,36443064
+2026-Q1,West Java,E-pharmacy,Generic Rx,310400623,3651,22045386
+2026-Q1,West Java,E-pharmacy,OTC,209169633,9507,30206694
+2026-Q1,West Java,E-pharmacy,Vaccines,51384289,604,3141247
+2026-Q1,Central & East Java,Hospital,Branded Rx,3225566465,37947,351704534
+2026-Q1,Central & East Java,Hospital,Generic Rx,2977910721,35034,226992839
+2026-Q1,Central & East Java,Hospital,OTC,1915026881,87046,296684709
+2026-Q1,Central & East Java,Hospital,Vaccines,458912133,5398,28644334
+2026-Q1,Central & East Java,Pharmacy,Branded Rx,2597664987,30560,313922906
+2026-Q1,Central & East Java,Pharmacy,Generic Rx,2378171471,27978,159300240
+2026-Q1,Central & East Java,Pharmacy,OTC,1518457566,69020,235451395
+2026-Q1,Central & East Java,Pharmacy,Vaccines,365666416,4301,21771904
+2026-Q1,Central & East Java,Clinic,Branded Rx,1237510193,14558,125701468
+2026-Q1,Central & East Java,Clinic,Generic Rx,1101191549,12955,81218671
+2026-Q1,Central & East Java,Clinic,OTC,739533329,33615,105330582
+2026-Q1,Central & East Java,Clinic,Vaccines,189906234,2234,12240798
+2026-Q1,Central & East Java,E-pharmacy,Branded Rx,367894322,4328,40057115
+2026-Q1,Central & East Java,E-pharmacy,Generic Rx,347308643,4085,26175740
+2026-Q1,Central & East Java,E-pharmacy,OTC,237756207,10807,38259618
+2026-Q1,Central & East Java,E-pharmacy,Vaccines,56323705,662,3322173
+2026-Q1,Sumatra,Hospital,Branded Rx,2168929656,25516,256914581
+2026-Q1,Sumatra,Hospital,Generic Rx,2070630778,24360,134824760
+2026-Q1,Sumatra,Hospital,OTC,1277260740,58057,181318282
+2026-Q1,Sumatra,Hospital,Vaccines,321200091,3778,19214046
+2026-Q1,Sumatra,Pharmacy,Branded Rx,1775685737,20890,186057107
+2026-Q1,Sumatra,Pharmacy,Generic Rx,1505448427,17711,103673084
+2026-Q1,Sumatra,Pharmacy,OTC,1042193177,47372,158403188
+2026-Q1,Sumatra,Pharmacy,Vaccines,275961785,3246,17188535
+2026-Q1,Sumatra,Clinic,Branded Rx,881363246,10368,99230079
+2026-Q1,Sumatra,Clinic,Generic Rx,805955047,9481,51384390
+2026-Q1,Sumatra,Clinic,OTC,549095343,24958,86976200
+2026-Q1,Sumatra,Clinic,Vaccines,136943574,1611,8706116
+2026-Q1,Sumatra,E-pharmacy,Branded Rx,261158803,3072,28147052
+2026-Q1,Sumatra,E-pharmacy,Generic Rx,228180041,2684,16401594
+2026-Q1,Sumatra,E-pharmacy,OTC,151466005,6884,20753937
+2026-Q1,Sumatra,E-pharmacy,Vaccines,38446702,452,2151002
+2026-Q1,Kalimantan & Sulawesi,Hospital,Branded Rx,1377607511,16207,137976572
+2026-Q1,Kalimantan & Sulawesi,Hospital,Generic Rx,1197029394,14082,77947812
+2026-Q1,Kalimantan & Sulawesi,Hospital,OTC,806523007,36660,117678399
+2026-Q1,Kalimantan & Sulawesi,Hospital,Vaccines,200035519,2353,12900688
+2026-Q1,Kalimantan & Sulawesi,Pharmacy,Branded Rx,1132775727,13326,115846833
+2026-Q1,Kalimantan & Sulawesi,Pharmacy,Generic Rx,983027582,11565,66711647
+2026-Q1,Kalimantan & Sulawesi,Pharmacy,OTC,662871783,30130,91930550
+2026-Q1,Kalimantan & Sulawesi,Pharmacy,Vaccines,173862140,2045,11460511
+2026-Q1,Kalimantan & Sulawesi,Clinic,Branded Rx,558095410,6565,61192015
+2026-Q1,Kalimantan & Sulawesi,Clinic,Generic Rx,483128587,5683,31128278
+2026-Q1,Kalimantan & Sulawesi,Clinic,OTC,330712564,15032,47272949
+2026-Q1,Kalimantan & Sulawesi,Clinic,Vaccines,86762385,1020,4853250
+2026-Q1,Kalimantan & Sulawesi,E-pharmacy,Branded Rx,159988008,1882,19186031
+2026-Q1,Kalimantan & Sulawesi,E-pharmacy,Generic Rx,151627252,1783,9863722
+2026-Q1,Kalimantan & Sulawesi,E-pharmacy,OTC,101235178,4601,13748879
+2026-Q1,Kalimantan & Sulawesi,E-pharmacy,Vaccines,25270836,297,1661356
+2026-Q1,Eastern Indonesia,Hospital,Branded Rx,829066002,9753,94775782
+2026-Q1,Eastern Indonesia,Hospital,Generic Rx,702800294,8268,47884453
+2026-Q1,Eastern Indonesia,Hospital,OTC,464018018,21091,73388225
+2026-Q1,Eastern Indonesia,Hospital,Vaccines,120391109,1416,7626615
+2026-Q1,Eastern Indonesia,Pharmacy,Branded Rx,629098560,7401,65367692
+2026-Q1,Eastern Indonesia,Pharmacy,Generic Rx,593943048,6987,45608272
+2026-Q1,Eastern Indonesia,Pharmacy,OTC,397540946,18070,63281505
+2026-Q1,Eastern Indonesia,Pharmacy,Vaccines,99055996,1165,6228490
+2026-Q1,Eastern Indonesia,Clinic,Branded Rx,311255664,3661,34358906
+2026-Q1,Eastern Indonesia,Clinic,Generic Rx,283840201,3339,17997093
+2026-Q1,Eastern Indonesia,Clinic,OTC,182936392,8315,26229887
+2026-Q1,Eastern Indonesia,Clinic,Vaccines,46844037,551,2918864
+2026-Q1,Eastern Indonesia,E-pharmacy,Branded Rx,100382545,1180,10925537
+2026-Q1,Eastern Indonesia,E-pharmacy,Generic Rx,90175863,1060,6928440
+2026-Q1,Eastern Indonesia,E-pharmacy,OTC,60220804,2737,8788568
+2026-Q1,Eastern Indonesia,E-pharmacy,Vaccines,13997466,164,793966
+2026-Q2,Jabodetabek,Hospital,Branded Rx,3877130992,45613,401268379
+2026-Q2,Jabodetabek,Hospital,Generic Rx,3940610612,46360,297927173
+2026-Q2,Jabodetabek,Hospital,OTC,2531338617,115060,378142001
+2026-Q2,Jabodetabek,Hospital,Vaccines,1615541866,19006,102741556
+2026-Q2,Jabodetabek,Pharmacy,Branded Rx,3065902264,36069,348080727
+2026-Q2,Jabodetabek,Pharmacy,Generic Rx,3241454700,38134,239712837
+2026-Q2,Jabodetabek,Pharmacy,OTC,2007387508,91244,299785222
+2026-Q2,Jabodetabek,Pharmacy,Vaccines,1232037101,14494,78196933
+2026-Q2,Jabodetabek,Clinic,Branded Rx,1572573471,18500,183390559
+2026-Q2,Jabodetabek,Clinic,Generic Rx,1630361644,19180,111747822
+2026-Q2,Jabodetabek,Clinic,OTC,969543797,44070,158427248
+2026-Q2,Jabodetabek,Clinic,Vaccines,650787985,7656,36470187
+2026-Q2,Jabodetabek,E-pharmacy,Branded Rx,623582553,7336,63808281
+2026-Q2,Jabodetabek,E-pharmacy,Generic Rx,656084025,7718,48741157
+2026-Q2,Jabodetabek,E-pharmacy,OTC,382544122,17388,61128758
+2026-Q2,Jabodetabek,E-pharmacy,Vaccines,270155458,3178,16719170
+2026-Q2,West Java,Hospital,Branded Rx,2757010858,32435,306222632
+2026-Q2,West Java,Hospital,Generic Rx,2624080975,30871,165840346
+2026-Q2,West Java,Hospital,OTC,1794291741,81558,277200562
+2026-Q2,West Java,Hospital,Vaccines,1116800703,13138,72819312
+2026-Q2,West Java,Pharmacy,Branded Rx,2224283245,26168,262862111
+2026-Q2,West Java,Pharmacy,Generic Rx,2250791234,26479,148450019
+2026-Q2,West Java,Pharmacy,OTC,1336859531,60766,192225694
+2026-Q2,West Java,Pharmacy,Vaccines,867952192,10211,52977411
+2026-Q2,West Java,Clinic,Branded Rx,1092611638,12854,118240548
+2026-Q2,West Java,Clinic,Generic Rx,1049642179,12348,79500149
+2026-Q2,West Java,Clinic,OTC,675417772,30700,100464901
+2026-Q2,West Java,Clinic,Vaccines,449249488,5285,29134531
+2026-Q2,West Java,E-pharmacy,Branded Rx,449819698,5291,53613949
+2026-Q2,West Java,E-pharmacy,Generic Rx,441461870,5193,31099024
+2026-Q2,West Java,E-pharmacy,OTC,278255750,12647,37720668
+2026-Q2,West Java,E-pharmacy,Vaccines,179361681,2110,10079641
+2026-Q2,Central & East Java,Hospital,Branded Rx,3040041891,35765,354413403
+2026-Q2,Central & East Java,Hospital,Generic Rx,3011829484,35433,209710377
+2026-Q2,Central & East Java,Hospital,OTC,2002501850,91022,303768054
+2026-Q2,Central & East Java,Hospital,Vaccines,1250808224,14715,75323902
+2026-Q2,Central & East Java,Pharmacy,Branded Rx,2573163443,30272,299140529
+2026-Q2,Central & East Java,Pharmacy,Generic Rx,2392963316,28152,169527442
+2026-Q2,Central & East Java,Pharmacy,OTC,1527316102,69423,218875871
+2026-Q2,Central & East Java,Pharmacy,Vaccines,1046094199,12306,62862487
+2026-Q2,Central & East Java,Clinic,Branded Rx,1287386201,15145,148976137
+2026-Q2,Central & East Java,Clinic,Generic Rx,1296919534,15257,89753936
+2026-Q2,Central & East Java,Clinic,OTC,792174984,36007,118958219
+2026-Q2,Central & East Java,Clinic,Vaccines,509803243,5997,31767253
+2026-Q2,Central & East Java,E-pharmacy,Branded Rx,515723234,6067,57107209
+2026-Q2,Central & East Java,E-pharmacy,Generic Rx,503336726,5921,38344703
+2026-Q2,Central & East Java,E-pharmacy,OTC,323581202,14708,52192374
+2026-Q2,Central & East Java,E-pharmacy,Vaccines,215338147,2533,12299061
+2026-Q2,Sumatra,Hospital,Branded Rx,2212207800,26025,264916031
+2026-Q2,Sumatra,Hospital,Generic Rx,2213562338,26041,143704206
+2026-Q2,Sumatra,Hospital,OTC,1295455180,58884,192068774
+2026-Q2,Sumatra,Hospital,Vaccines,837750944,9855,47657695
+2026-Q2,Sumatra,Pharmacy,Branded Rx,1684195307,19814,191540816
+2026-Q2,Sumatra,Pharmacy,Generic Rx,1761248273,20720,133077049
+2026-Q2,Sumatra,Pharmacy,OTC,1039899755,47268,162727254
+2026-Q2,Sumatra,Pharmacy,Vaccines,711348007,8368,39633286
+2026-Q2,Sumatra,Clinic,Branded Rx,913323814,10744,109860055
+2026-Q2,Sumatra,Clinic,Generic Rx,832298414,9791,63533548
+2026-Q2,Sumatra,Clinic,OTC,533080522,24230,79758347
+2026-Q2,Sumatra,Clinic,Vaccines,367212636,4320,23497693
+2026-Q2,Sumatra,E-pharmacy,Branded Rx,344196917,4049,37343121
+2026-Q2,Sumatra,E-pharmacy,Generic Rx,347346904,4086,23531928
+2026-Q2,Sumatra,E-pharmacy,OTC,211480480,9612,30570723
+2026-Q2,Sumatra,E-pharmacy,Vaccines,144925484,1705,7859859
+2026-Q2,Kalimantan & Sulawesi,Hospital,Branded Rx,1407004008,16552,152927376
+2026-Q2,Kalimantan & Sulawesi,Hospital,Generic Rx,1296659730,15254,87707322
+2026-Q2,Kalimantan & Sulawesi,Hospital,OTC,867418072,39428,130431807
+2026-Q2,Kalimantan & Sulawesi,Hospital,Vaccines,532654483,6266,35059850
+2026-Q2,Kalimantan & Sulawesi,Pharmacy,Branded Rx,1151835744,13551,138654890
+2026-Q2,Kalimantan & Sulawesi,Pharmacy,Generic Rx,1046776520,12315,69838731
+2026-Q2,Kalimantan & Sulawesi,Pharmacy,OTC,653881533,29721,103555168
+2026-Q2,Kalimantan & Sulawesi,Pharmacy,Vaccines,435308547,5121,24183421
+2026-Q2,Kalimantan & Sulawesi,Clinic,Branded Rx,555423976,6534,66123837
+2026-Q2,Kalimantan & Sulawesi,Clinic,Generic Rx,562306756,6615,37461172
+2026-Q2,Kalimantan & Sulawesi,Clinic,OTC,330703138,15031,53764111
+2026-Q2,Kalimantan & Sulawesi,Clinic,Vaccines,224340629,2639,13999979
+2026-Q2,Kalimantan & Sulawesi,E-pharmacy,Branded Rx,217402007,2557,21797939
+2026-Q2,Kalimantan & Sulawesi,E-pharmacy,Generic Rx,224848138,2645,15504277
+2026-Q2,Kalimantan & Sulawesi,E-pharmacy,OTC,132866639,6039,21677257
+2026-Q2,Kalimantan & Sulawesi,E-pharmacy,Vaccines,91433967,1075,5816987
+2026-Q2,Eastern Indonesia,Hospital,Branded Rx,766392722,9016,90309442
+2026-Q2,Eastern Indonesia,Hospital,Generic Rx,744727124,8761,55913256
+2026-Q2,Eastern Indonesia,Hospital,OTC,487336752,22151,70748895
+2026-Q2,Eastern Indonesia,Hospital,Vaccines,319928713,3763,20833768
+2026-Q2,Eastern Indonesia,Pharmacy,Branded Rx,624892967,7351,63640940
+2026-Q2,Eastern Indonesia,Pharmacy,Generic Rx,624447390,7346,41424657
+2026-Q2,Eastern Indonesia,Pharmacy,OTC,376382995,17108,52634705
+2026-Q2,Eastern Indonesia,Pharmacy,Vaccines,243145027,2860,13718539
+2026-Q2,Eastern Indonesia,Clinic,Branded Rx,313858163,3692,33177984
+2026-Q2,Eastern Indonesia,Clinic,Generic Rx,319466002,3758,21423215
+2026-Q2,Eastern Indonesia,Clinic,OTC,195841735,8901,27483841
+2026-Q2,Eastern Indonesia,Clinic,Vaccines,125348384,1474,6796133
+2026-Q2,Eastern Indonesia,E-pharmacy,Branded Rx,126315270,1486,12547858
+2026-Q2,Eastern Indonesia,E-pharmacy,Generic Rx,129050572,1518,9125771
+2026-Q2,Eastern Indonesia,E-pharmacy,OTC,76852118,3493,11469627
+2026-Q2,Eastern Indonesia,E-pharmacy,Vaccines,53795676,632,2973576
+2026-Q3,Jabodetabek,Hospital,Branded Rx,4078037239,47976,442499285
+2026-Q3,Jabodetabek,Hospital,Generic Rx,4191184020,49308,313016881
+2026-Q3,Jabodetabek,Hospital,OTC,2469314284,112241,370892434
+2026-Q3,Jabodetabek,Hospital,Vaccines,635715084,7479,41823242
+2026-Q3,Jabodetabek,Pharmacy,Branded Rx,3111869494,36610,365054356
+2026-Q3,Jabodetabek,Pharmacy,Generic Rx,3423972599,40282,246196221
+2026-Q3,Jabodetabek,Pharmacy,OTC,1977770038,89898,287620304
+2026-Q3,Jabodetabek,Pharmacy,Vaccines,476955076,5611,26498586
+2026-Q3,Jabodetabek,Clinic,Branded Rx,1512939863,17799,174441304
+2026-Q3,Jabodetabek,Clinic,Generic Rx,1636317468,19250,106827724
+2026-Q3,Jabodetabek,Clinic,OTC,956914970,43496,153334207
+2026-Q3,Jabodetabek,Clinic,Vaccines,258848624,3045,16060656
+2026-Q3,Jabodetabek,E-pharmacy,Branded Rx,835017127,9823,87116238
+2026-Q3,Jabodetabek,E-pharmacy,Generic Rx,887004784,10435,61586819
+2026-Q3,Jabodetabek,E-pharmacy,OTC,520672368,23666,77254626
+2026-Q3,Jabodetabek,E-pharmacy,Vaccines,131592895,1548,8624788
+2026-Q3,West Java,Hospital,Branded Rx,2897146426,34084,321686433
+2026-Q3,West Java,Hospital,Generic Rx,2860283482,33650,218866989
+2026-Q3,West Java,Hospital,OTC,1713924212,77905,249714503
+2026-Q3,West Java,Hospital,Vaccines,415006690,4882,24310892
+2026-Q3,West Java,Pharmacy,Branded Rx,2207508330,25970,242960151
+2026-Q3,West Java,Pharmacy,Generic Rx,2278019836,26800,159612419
+2026-Q3,West Java,Pharmacy,OTC,1328563965,60389,189885085
+2026-Q3,West Java,Pharmacy,Vaccines,335104343,3942,19702170
+2026-Q3,West Java,Clinic,Branded Rx,1055842699,12421,105050933
+2026-Q3,West Java,Clinic,Generic Rx,1151134394,13542,76273398
+2026-Q3,West Java,Clinic,OTC,704861245,32039,106346424
+2026-Q3,West Java,Clinic,Vaccines,179097446,2107,11084435
+2026-Q3,West Java,E-pharmacy,Branded Rx,610448924,7181,72240523
+2026-Q3,West Java,E-pharmacy,Generic Rx,627019016,7376,42365096
+2026-Q3,West Java,E-pharmacy,OTC,395688643,17985,55192193
+2026-Q3,West Java,E-pharmacy,Vaccines,96463683,1134,5953607
+2026-Q3,Central & East Java,Hospital,Branded Rx,3017364035,35498,354167237
+2026-Q3,Central & East Java,Hospital,Generic Rx,3486105923,41013,250241920
+2026-Q3,Central & East Java,Hospital,OTC,2043495592,92886,325664878
+2026-Q3,Central & East Java,Hospital,Vaccines,481194236,5661,29008837
+2026-Q3,Central & East Java,Pharmacy,Branded Rx,2530385561,29769,296987879
+2026-Q3,Central & East Java,Pharmacy,Generic Rx,2765465505,32534,206220010
+2026-Q3,Central & East Java,Pharmacy,OTC,1610868323,73221,260614158
+2026-Q3,Central & East Java,Pharmacy,Vaccines,406664109,4784,25343272
+2026-Q3,Central & East Java,Clinic,Branded Rx,1230487223,14476,122661773
+2026-Q3,Central & East Java,Clinic,Generic Rx,1292616225,15207,87962411
+2026-Q3,Central & East Java,Clinic,OTC,767163888,34871,122803480
+2026-Q3,Central & East Java,Clinic,Vaccines,200848672,2362,12358863
+2026-Q3,Central & East Java,E-pharmacy,Branded Rx,691525676,8135,78816370
+2026-Q3,Central & East Java,E-pharmacy,Generic Rx,723823051,8515,45634438
+2026-Q3,Central & East Java,E-pharmacy,OTC,444148757,20188,69930316
+2026-Q3,Central & East Java,E-pharmacy,Vaccines,107859236,1268,6517114
+2026-Q3,Sumatra,Hospital,Branded Rx,2208225337,25979,221823098
+2026-Q3,Sumatra,Hospital,Generic Rx,2360914587,27775,157073322
+2026-Q3,Sumatra,Hospital,OTC,1314380496,59744,187912703
+2026-Q3,Sumatra,Hospital,Vaccines,351070779,4130,19822373
+2026-Q3,Sumatra,Pharmacy,Branded Rx,1780583314,20948,214500056
+2026-Q3,Sumatra,Pharmacy,Generic Rx,1843926724,21693,126043172
+2026-Q3,Sumatra,Pharmacy,OTC,1095934812,49815,170429806
+2026-Q3,Sumatra,Pharmacy,Vaccines,281889931,3316,17309081
+2026-Q3,Sumatra,Clinic,Branded Rx,881852384,10374,88806398
+2026-Q3,Sumatra,Clinic,Generic Rx,889995801,10470,59233816
+2026-Q3,Sumatra,Clinic,OTC,562475546,25567,81071015
+2026-Q3,Sumatra,Clinic,Vaccines,138210233,1626,7484033
+2026-Q3,Sumatra,E-pharmacy,Branded Rx,448870740,5280,47092376
+2026-Q3,Sumatra,E-pharmacy,Generic Rx,506730123,5961,36834513
+2026-Q3,Sumatra,E-pharmacy,OTC,301734968,13715,43367068
+2026-Q3,Sumatra,E-pharmacy,Vaccines,74253781,873,4423740
+2026-Q3,Kalimantan & Sulawesi,Hospital,Branded Rx,1378544032,16218,140069810
+2026-Q3,Kalimantan & Sulawesi,Hospital,Generic Rx,1525423861,17946,100356874
+2026-Q3,Kalimantan & Sulawesi,Hospital,OTC,915369064,41607,149285371
+2026-Q3,Kalimantan & Sulawesi,Hospital,Vaccines,207862297,2445,12369397
+2026-Q3,Kalimantan & Sulawesi,Pharmacy,Branded Rx,1141958599,13434,137375771
+2026-Q3,Kalimantan & Sulawesi,Pharmacy,Generic Rx,1168183345,13743,77989324
+2026-Q3,Kalimantan & Sulawesi,Pharmacy,OTC,678601104,30845,110861446
+2026-Q3,Kalimantan & Sulawesi,Pharmacy,Vaccines,169665504,1996,10345807
+2026-Q3,Kalimantan & Sulawesi,Clinic,Branded Rx,533458228,6275,58962842
+2026-Q3,Kalimantan & Sulawesi,Clinic,Generic Rx,613637738,7219,39798378
+2026-Q3,Kalimantan & Sulawesi,Clinic,OTC,360629663,16392,54189054
+2026-Q3,Kalimantan & Sulawesi,Clinic,Vaccines,90739628,1067,5665786
+2026-Q3,Kalimantan & Sulawesi,E-pharmacy,Branded Rx,290745716,3420,34525916
+2026-Q3,Kalimantan & Sulawesi,E-pharmacy,Generic Rx,316572610,3724,20054141
+2026-Q3,Kalimantan & Sulawesi,E-pharmacy,OTC,179330471,8151,26854896
+2026-Q3,Kalimantan & Sulawesi,E-pharmacy,Vaccines,46942115,552,2704965
+2026-Q3,Eastern Indonesia,Hospital,Branded Rx,762001499,8964,81204308
+2026-Q3,Eastern Indonesia,Hospital,Generic Rx,823231275,9685,61547433
+2026-Q3,Eastern Indonesia,Hospital,OTC,474326930,21560,74716937
+2026-Q3,Eastern Indonesia,Hospital,Vaccines,129032103,1518,7153604
+2026-Q3,Eastern Indonesia,Pharmacy,Branded Rx,659282053,7756,75610763
+2026-Q3,Eastern Indonesia,Pharmacy,Generic Rx,697866897,8210,46797322
+2026-Q3,Eastern Indonesia,Pharmacy,OTC,394257058,17920,57871803
+2026-Q3,Eastern Indonesia,Pharmacy,Vaccines,104819944,1233,6401367
+2026-Q3,Eastern Indonesia,Clinic,Branded Rx,311756186,3667,33799720
+2026-Q3,Eastern Indonesia,Clinic,Generic Rx,327919704,3857,20880534
+2026-Q3,Eastern Indonesia,Clinic,OTC,191726942,8714,30684034
+2026-Q3,Eastern Indonesia,Clinic,Vaccines,48849831,574,3186332
+2026-Q3,Eastern Indonesia,E-pharmacy,Branded Rx,166446711,1958,17451275
+2026-Q3,Eastern Indonesia,E-pharmacy,Generic Rx,181348290,2133,11906945
+2026-Q3,Eastern Indonesia,E-pharmacy,OTC,106461561,4839,17426156
+2026-Q3,Eastern Indonesia,E-pharmacy,Vaccines,27992660,329,1784351
+2026-Q4,Jabodetabek,Hospital,Branded Rx,3951859835,46492,470648033
+2026-Q4,Jabodetabek,Hospital,Generic Rx,4701321606,55309,332332635
+2026-Q4,Jabodetabek,Hospital,OTC,2599859265,118175,354839923
+2026-Q4,Jabodetabek,Hospital,Vaccines,650777617,7656,38662910
+2026-Q4,Jabodetabek,Pharmacy,Branded Rx,3199488590,37641,362114265
+2026-Q4,Jabodetabek,Pharmacy,Generic Rx,3525289738,41473,224510462
+2026-Q4,Jabodetabek,Pharmacy,OTC,2122057665,96457,294582644
+2026-Q4,Jabodetabek,Pharmacy,Vaccines,507384726,5969,29491207
+2026-Q4,Jabodetabek,Clinic,Branded Rx,1528765940,17985,176203598
+2026-Q4,Jabodetabek,Clinic,Generic Rx,1886940181,22199,125750160
+2026-Q4,Jabodetabek,Clinic,OTC,1033474084,46976,148846197
+2026-Q4,Jabodetabek,Clinic,Vaccines,255858264,3010,15027173
+2026-Q4,Jabodetabek,E-pharmacy,Branded Rx,1040805122,12244,106741282
+2026-Q4,Jabodetabek,E-pharmacy,Generic Rx,1206489426,14193,91311269
+2026-Q4,Jabodetabek,E-pharmacy,OTC,701938678,31906,99395049
+2026-Q4,Jabodetabek,E-pharmacy,Vaccines,182667315,2149,12048316
+2026-Q4,West Java,Hospital,Branded Rx,2716896399,31963,277316640
+2026-Q4,West Java,Hospital,Generic Rx,3055062224,35941,196348859
+2026-Q4,West Java,Hospital,OTC,1752655388,79666,241398187
+2026-Q4,West Java,Hospital,Vaccines,433585915,5101,24757882
+2026-Q4,West Java,Pharmacy,Branded Rx,2199655634,25878,260702157
+2026-Q4,West Java,Pharmacy,Generic Rx,2584566782,30406,177763772
+2026-Q4,West Java,Pharmacy,OTC,1412371509,64198,212879758
+2026-Q4,West Java,Pharmacy,Vaccines,351774453,4138,20423475
+2026-Q4,West Java,Clinic,Branded Rx,1044391089,12286,109771101
+2026-Q4,West Java,Clinic,Generic Rx,1319772457,15526,85471412
+2026-Q4,West Java,Clinic,OTC,712561886,32389,109655299
+2026-Q4,West Java,Clinic,Vaccines,184541835,2171,10443510
+2026-Q4,West Java,E-pharmacy,Branded Rx,736377902,8663,76926439
+2026-Q4,West Java,E-pharmacy,Generic Rx,861235724,10132,59633699
+2026-Q4,West Java,E-pharmacy,OTC,513812163,23355,82446562
+2026-Q4,West Java,E-pharmacy,Vaccines,127457105,1499,6916043
+2026-Q4,Central & East Java,Hospital,Branded Rx,2974670034,34996,340924729
+2026-Q4,Central & East Java,Hospital,Generic Rx,3744845915,44057,260737728
+2026-Q4,Central & East Java,Hospital,OTC,2052942159,93315,277158197
+2026-Q4,Central & East Java,Hospital,Vaccines,503280593,5920,32774602
+2026-Q4,Central & East Java,Pharmacy,Branded Rx,2577795736,30327,303716355
+2026-Q4,Central & East Java,Pharmacy,Generic Rx,3017935687,35505,200627880
+2026-Q4,Central & East Java,Pharmacy,OTC,1564506433,71113,218454148
+2026-Q4,Central & East Java,Pharmacy,Vaccines,407950370,4799,25368353
+2026-Q4,Central & East Java,Clinic,Branded Rx,1303365324,15333,149728232
+2026-Q4,Central & East Java,Clinic,Generic Rx,1462153309,17201,107771238
+2026-Q4,Central & East Java,Clinic,OTC,810605917,36845,122843296
+2026-Q4,Central & East Java,Clinic,Vaccines,194148845,2284,12306626
+2026-Q4,Central & East Java,E-pharmacy,Branded Rx,838263572,9861,99953075
+2026-Q4,Central & East Java,E-pharmacy,Generic Rx,1008702611,11867,67838228
+2026-Q4,Central & East Java,E-pharmacy,OTC,540817532,24582,77095604
+2026-Q4,Central & East Java,E-pharmacy,Vaccines,142342720,1674,8879763
+2026-Q4,Sumatra,Hospital,Branded Rx,2062225395,24261,207352107
+2026-Q4,Sumatra,Hospital,Generic Rx,2482635950,29207,176665550
+2026-Q4,Sumatra,Hospital,OTC,1383540426,62888,196058042
+2026-Q4,Sumatra,Hospital,Vaccines,353335110,4156,19124454
+2026-Q4,Sumatra,Pharmacy,Branded Rx,1682286069,19791,183596616
+2026-Q4,Sumatra,Pharmacy,Generic Rx,2072195471,24378,149247929
+2026-Q4,Sumatra,Pharmacy,OTC,1162318130,52832,173486589
+2026-Q4,Sumatra,Pharmacy,Vaccines,272417750,3204,15518196
+2026-Q4,Sumatra,Clinic,Branded Rx,897704808,10561,102789338
+2026-Q4,Sumatra,Clinic,Generic Rx,971553782,11430,61504235
+2026-Q4,Sumatra,Clinic,OTC,559585428,25435,86866627
+2026-Q4,Sumatra,Clinic,Vaccines,138800862,1632,7923735
+2026-Q4,Sumatra,E-pharmacy,Branded Rx,602051226,7082,71856944
+2026-Q4,Sumatra,E-pharmacy,Generic Rx,664861996,7821,42203687
+2026-Q4,Sumatra,E-pharmacy,OTC,379925088,17269,56083290
+2026-Q4,Sumatra,E-pharmacy,Vaccines,98307386,1156,5542271
+2026-Q4,Kalimantan & Sulawesi,Hospital,Branded Rx,1405837583,16539,162038025
+2026-Q4,Kalimantan & Sulawesi,Hospital,Generic Rx,1576776838,18550,103867116
+2026-Q4,Kalimantan & Sulawesi,Hospital,OTC,932236221,42374,134569671
+2026-Q4,Kalimantan & Sulawesi,Hospital,Vaccines,229723300,2702,13041324
+2026-Q4,Kalimantan & Sulawesi,Pharmacy,Branded Rx,1061799316,12491,122882413
+2026-Q4,Kalimantan & Sulawesi,Pharmacy,Generic Rx,1234951403,14528,94260107
+2026-Q4,Kalimantan & Sulawesi,Pharmacy,OTC,712018313,32364,100123585
+2026-Q4,Kalimantan & Sulawesi,Pharmacy,Vaccines,173152956,2037,10216777
+2026-Q4,Kalimantan & Sulawesi,Clinic,Branded Rx,555138917,6531,66546028
+2026-Q4,Kalimantan & Sulawesi,Clinic,Generic Rx,608111075,7154,41660741
+2026-Q4,Kalimantan & Sulawesi,Clinic,OTC,345936394,15724,56810917
+2026-Q4,Kalimantan & Sulawesi,Clinic,Vaccines,85851576,1010,4689392
+2026-Q4,Kalimantan & Sulawesi,E-pharmacy,Branded Rx,360242416,4238,38781205
+2026-Q4,Kalimantan & Sulawesi,E-pharmacy,Generic Rx,452297623,5321,34089749
+2026-Q4,Kalimantan & Sulawesi,E-pharmacy,OTC,251469596,11430,41473848
+2026-Q4,Kalimantan & Sulawesi,E-pharmacy,Vaccines,64089219,753,3714029
+2026-Q4,Eastern Indonesia,Hospital,Branded Rx,415593705,4889,49700599
+2026-Q4,Eastern Indonesia,Hospital,Generic Rx,507516871,5970,32200175
+2026-Q4,Eastern Indonesia,Hospital,OTC,284441405,12929,41630441
+2026-Q4,Eastern Indonesia,Hospital,Vaccines,69077690,812,4005150
+2026-Q4,Eastern Indonesia,Pharmacy,Branded Rx,603485649,7099,59783193
+2026-Q4,Eastern Indonesia,Pharmacy,Generic Rx,704596716,8289,47856587
+2026-Q4,Eastern Indonesia,Pharmacy,OTC,425581276,19344,59032910
+2026-Q4,Eastern Indonesia,Pharmacy,Vaccines,106484424,1252,6015180
+2026-Q4,Eastern Indonesia,Clinic,Branded Rx,307589914,3618,36010972
+2026-Q4,Eastern Indonesia,Clinic,Generic Rx,371830106,4374,25676464
+2026-Q4,Eastern Indonesia,Clinic,OTC,194346485,8833,28997258
+2026-Q4,Eastern Indonesia,Clinic,Vaccines,50232371,590,3266816
+2026-Q4,Eastern Indonesia,E-pharmacy,Branded Rx,208714272,2455,22335240
+2026-Q4,Eastern Indonesia,E-pharmacy,Generic Rx,258426602,3040,16390436
+2026-Q4,Eastern Indonesia,E-pharmacy,OTC,139176201,6326,22178387
+2026-Q4,Eastern Indonesia,E-pharmacy,Vaccines,36043397,424,1963925

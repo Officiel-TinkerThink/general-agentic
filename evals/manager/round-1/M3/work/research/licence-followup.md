@@ -1,0 +1,11 @@
+**Question:** Can our PBF company also hold the device licence; do branch warehouses need their own device licence; how does a distributor reach government buyers (e-catalogue)?
+
+**Answer in brief:** Yes, the same PT can: Permenkes 1191/2010 Art. 8 says a PBF that wants to operate as a device distributor must hold the device-distributor licence (so it is an added licence, not a new company). Branches need their own licence: Art. 9(1) every distributor and distributor branch must have a licence; Art. 9(3) branch licence issued by the provincial health office; Art. 10 valid only in that province; Art. 18a branch applicant must already hold the head licence. A 2026 consultant guide says this still applies under IDAK (branch cannot ride on head-office IDAK). Government buying runs through the Ministry of Health's sectoral e-catalogue; an IDAK is needed to take part.
+
+**Findings:**
+- Permenkes 1191/2010 on Penyalur Alat Kesehatan, Arts. 5, 8, 9, 10, 12, 18. [peraturan.go.id BN 401/2010](https://www.peraturan.go.id/files/bn401-2010.pdf). High for 2010 text; current applicability under risk-based licensing medium.
+- "Cabang PAK memerlukan izin tersendiri - tidak bisa menumpang IDAK kantor pusat"; without IDAK no participation in e-catalogue. [Siapa Saja yang Wajib Memiliki IPAK/IDAK?, izin.co.id, 24 Aug 2026](https://izin.co.id/blog/siapa-saja-yang-harus-memiliki-ipak-idak/). Medium.
+- Ministry of Health, LKPP and Telkom developing health sectoral e-catalogue version 6; Ministry has consolidated procurement of drugs and medical consumables since 2025, with estimated savings of over Rp1.8 tn over two years (38.70% of initial value). [Kemenkes, 22 Jul 2026](https://www.kemkes.go.id/id/kemenkes-lkpp-dan-pt-telkom-perkuat-kerja-sama-pengembangan-katalog-elektronik-sektoral-kesehatan). High. Implication: strong price pressure on consumables sold to government.
+- Sectoral e-catalogue launched 11 Feb 2022 covering devices and medicines. [Kemenkes, 11 Feb 2022](https://kemkes.go.id/id/cegah-kecurangan-pengadaan-barang-dan-jasa-kesehatan-harus-dilakukan-lewat-e-katalog). High.
+
+**Gaps:** Fees and processing time for branch device licences; who may be the listed provider (principal vs distributor) in e-catalogue v6.

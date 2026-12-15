@@ -1,0 +1,24 @@
+**Question:** What do current BPOM CDOB rules (and related reporting rules) require of a PBF's computerised warehouse system?
+
+**Answer in brief:** The current CDOB standard is Peraturan BPOM No. 20 Tahun 2025 (set 24 June 2025, promulgated 3 July 2025), which revokes PerBPOM 9/2019 and its amendment 6/2020 and aligns CDOB with PIC/S GDP and WHO guidance; it also explicitly allows PBFs to apply CDOB through electronic systems (Art. 4). The detailed technical annex of 20/2025 could not be read; the requirements below are from the 2019 technical guideline it replaces, which follows the same PIC/S GDP model. A WMS must at minimum record batch and expiry at receipt and despatch, enforce FEFO, segregate quarantine/returns/recalls, support recall and stock reconciliation, and be validated, access-controlled and backed up. Separately, PerBPOM 2/2022 obliges every PBF and PBF branch to report receipts and distribution of medicines online to BPOM.
+
+**Findings:**
+- PerBPOM 20/2025 "Standar CDOB" set by the BPOM Head on 24 June 2025, promulgated by the Ministry of Law 3 July 2025; replaces PerBPOM 9/2019 and 6/2020; 9 articles + annex of 12 chapters; adds electronic-system (B2B/online) distribution and more detailed cold-chain rules. [BPOM press release HM.01.1.2.08.25.139](https://www.pom.go.id/siaran-pers/bpom-tetapkan-peraturan-terbaru-tentang-standar-cara-distribusi-obat-yang-baik), 8 Aug 2025. Confidence: high.
+- Aligned with PIC/S GDP (2014) and WHO TRS 1025 Annex 7 / TRS 996 Annex 6; sanctions under Art. 6 include written warning, temporary suspension and revocation of the CDOB certificate. [news.sah.co.id](https://news.sah.co.id/standar-cara-distribusi-obat-yang-baik-cdob/), 15 Oct 2025. Confidence: medium (secondary).
+- Art. 4 PerBPOM 20/2025: PBF, PBF branches and pharmacy service facilities may use an electronic system to apply CDOB, run in-house or with a licensed electronic system provider (PSE/PPMSE); a PSE that operates a system used for drug distribution must itself apply CDOB. [api-law.crpg.info, Art. 4](https://api-law.crpg.info/peraturan/perban/20/2025/pasal/4). Confidence: medium (unofficial mirror of official text).
+- 2019 guideline (replaced, same model): computerised system must be fully tested/validated before use and after significant change (3.19, 3.27); data entered/changed only by authorised staff (3.21); data protected (3.22); periodic backup stored at a separate secure location (3.23); written procedure for system failure (3.24). [PerKa BPOM 9/2019, BPK JDIH](https://peraturan.bpk.go.id/Download/175439/Peraturan%20Kepala%20BPOM%20Nomor%209%20Tahun%202019.pdf). Confidence: high for 2019 text.
+- Batch number and expiry date must be recorded at receipt (4.15), appear on delivery documents (4.41) and in distribution records (9.11). Same source.
+- Stock rotation by FEFO (4.24); picking by FEFO with sufficient remaining shelf life (4.36). Same source.
+- Quarantine/hold stock in a separate locked area (3.3); returns stored apart from saleable stock (6.10); suspected falsified product quarantined and labelled (6.19). Same source.
+- Recall executed immediately on notice (6.28), with reconciliation of quantities delivered vs returned (6.32) and periodic recall-effectiveness evaluation (6.27). Same source.
+- Periodic risk-based stock counts (4.27); discrepancies investigated (4.28). Same source.
+- Temperature mapping of storage areas (3.14); cold rooms +2 to +8 C; temperature monitored at least 3 times a day, with alarms (Annex II). Records kept at least 3 years (9.6). Same source.
+- Narcotics/psychotropics: secure locked storage, restricted access, special order forms (Annex III). Same source.
+- PerBPOM 2/2022 (7 Jan 2022): PBF and PBF branches must report receipts and distribution of medicines to BPOM online (Arts. 4, 5, 10); quarterly reports due by the 25th of Jan/Apr/Jul/Oct; monthly reports for narcotics, psychotropics, precursors and "obat-obat tertentu" due by the 10th of the following month (Art. 7). [PerBPOM 2/2022, BPK JDIH](https://peraturan.bpk.go.id/Download/218531/Peraturan%20BPOM%20Nomor%202%20Tahun%202022.pdf). Confidence: high.
+- 2D barcode: PerBPOM 33/2018 requires 2D barcodes on medicine packs (manufacturer duty); no PBF scanning duty found. [BPOM news 4 Jul 2019](https://www.pom.go.id/berita/percepatan-penerapan-system-2d-barcode). Confidence: medium.
+
+**Conflicts:** None found; the 2025 standard replaces the 2019 guideline, whose clause numbers may have changed.
+
+**Gaps:** Full annex of PerBPOM 20/2025 (clause numbers, any new data-integrity / audit-trail wording, transition period) not read; BPK detail page failed to load. Settle by reading the annex on JDIH BPOM. Whether a 2D-barcode scan-at-receipt duty for PBFs is coming not confirmed.
+
+**Best sources:** BPOM press release (status of 20/2025); PerKa 9/2019 text (detailed clauses); PerBPOM 2/2022 (reporting duty).
