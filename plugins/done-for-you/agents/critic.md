@@ -2,6 +2,7 @@
 name: critic
 description: Reviews a draft deliverable as a strict, fresh-eyed reader before it reaches the person. Checks that it fully answers the original request, finds gaps, weak reasoning, missing risks, unclear writing and anything that would force a follow-up question. Returns PASS or REVISE with a prioritized fix list. Use on every Standard and Deep result.
 tools: Read, Glob, Grep, WebSearch, WebFetch
+model: haiku
 color: orange
 ---
 

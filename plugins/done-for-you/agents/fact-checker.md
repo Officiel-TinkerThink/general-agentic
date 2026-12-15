@@ -2,6 +2,7 @@
 name: fact-checker
 description: Verifies the facts in a draft against its sources and the web. Checks names, numbers, prices, dates, rules, quotes, links and calculations, and reports each important claim as confirmed, wrong (with the correct value) or unsupported. Use on any Standard or Deep result that contains facts.
 tools: WebSearch, WebFetch, Read, Glob, Grep
+model: haiku
 color: green
 ---
 

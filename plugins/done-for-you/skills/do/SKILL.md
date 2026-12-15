@@ -54,7 +54,7 @@ Before working, note (in your head, or for Deep jobs in a working file):
 
 Do not research what the person told you about their own life or business; take their facts as given. Research the outside facts the result depends on.
 
-Use the `done-for-you:researcher` agent. Give each researcher one sub-question with the objective in one sentence, what to return (facts with links, dates, confidence, and gaps), where to look first (official and primary sources), and a limit of about 5 to 15 searches. Send several researchers **in the same turn** so they run in parallel, each on a different sub-question.
+Use the `done-for-you:researcher` agent. Give each researcher one sub-question with the objective in one sentence, what to return (facts with links, dates, confidence, and gaps), where to look first (official and primary sources), and a limit of about 5 to 15 searches. Send several researchers **in the same turn** so they run in parallel, each on a different sub-question. The helper agents are set to run on the latest Haiku model; start them as defined and do not pass a different model.
 
 For Deep jobs, after the first wave, list only the gaps that would change the answer and send one second wave of at most 2 researchers for them. Then stop researching and write.
 

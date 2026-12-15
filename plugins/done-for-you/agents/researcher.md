@@ -2,6 +2,7 @@
 name: researcher
 description: Researches one focused question on the web (and in any files it is pointed to) and returns sourced facts, with dates, confidence and gaps. Use for any sub-question where the answer depends on facts, prices, rules, options or current information. Send several in parallel, each with a different question.
 tools: WebSearch, WebFetch, Read, Glob, Grep
+model: haiku
 color: blue
 ---
 

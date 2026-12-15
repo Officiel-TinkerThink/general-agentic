@@ -94,3 +94,6 @@ Conclusion: scores have levelled off. Every case passes in plain-chat mode, most
 | D2 | 25–26 | 25–28 |
 
 Ranges show different graders' scores for the same reply.
+
+## Version 0.3.1: helper agents on Haiku
+At Bornok's request, the researcher, critic and fact-checker agents now set `model: haiku`, which follows the newest Haiku on the Anthropic API (Haiku 5.5 as of December 2026). Not retested: this build environment cannot run Haiku (no signed-in Claude Code, and its own helpers run on larger models only). The plain-chat results above do not use helper agents, so they are unaffected. Full-mode quality on Haiku helpers is untested.
