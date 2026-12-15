@@ -1,0 +1,26 @@
+{
+ "Q1": {
+  "A": "round-1",
+  "B": "round-2"
+ },
+ "S2": {
+  "A": "round-1",
+  "B": "round-2"
+ },
+ "S3": {
+  "A": "round-2",
+  "B": "round-1"
+ },
+ "D2": {
+  "A": "round-1",
+  "B": "round-2"
+ },
+ "S1": {
+  "A": "round-2",
+  "B": "round-1"
+ },
+ "D1": {
+  "A": "round-1",
+  "B": "round-2"
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "everyday-ai-plugins",
+  "description": "Plugins that let non-technical people get finished work from Claude instead of chatting with it.",
+  "owner": { "name": "Officiel-TinkerThink" },
+  "plugins": [
+    {
+      "name": "done-for-you",
+      "source": "./plugins/done-for-you",
+      "description": "Ask in plain words and get a finished, checked result. Researchers, a critic and a fact-checker work behind the scenes.",
+      "category": "productivity",
+      "tags": ["research", "writing", "planning", "non-technical"]
+    }
+  ]
+}

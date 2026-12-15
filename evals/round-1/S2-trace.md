@@ -1,0 +1,40 @@
+# S2 trace: memo to branch heads on cold-chain temperature logging
+
+## Skill chosen and why
+- **write** (`skills/write/SKILL.md`). Its description names "memo" and "announcement", and its when_to_use example ("draft a memo to the team about the new schedule") is almost the same as this request. `do` would also match ("write ... letter"), but `write` is the more specific skill, so Claude would most likely load it. `check`, `plan`, `research`, `decide` and `analyze-data` do not fit. `help` cannot be invoked by the model.
+- `write` sends you to "the quality bar in the `do` skill". So I also read `do/SKILL.md` and its three references (quality-bar, deliverables, effort-levels), plus `agents/critic.md` and `agents/fact-checker.md` to copy their checklists for the self-review.
+
+## Size chosen
+- **Standard.** `write` says "Standard for a letter, memo, announcement or proposal". The request is short, but it is a memo that sets policy for several branches and touches a regulated area, so Standard was right.
+
+## Searches done (4 web searches, 5 fetches)
+1. Search: `Peraturan BPOM CDOB pedoman teknis produk rantai dingin pemantauan suhu 2-8 derajat`
+2. Search: `BPOM Good Distribution Practice CDOB cold chain product temperature monitoring regulation 2020`
+3. Fetch: pom.go.id press release. Found that **Peraturan BPOM No. 20/2025** (in force 3 July 2025) replaced No. 9/2019 and No. 6/2020. This mattered: my first instinct was to cite the 2019 rule.
+4. Fetch: Peraturan BPOM 9/2019 PDF. Its Annex II (CCP) says 2–8 °C, temperature checked "minimal 3 (tiga) kali sehari setiap pagi, siang dan sore", and continuous monitoring with alarms for cold rooms.
+5. Search: `Peraturan BPOM Nomor 20 Tahun 2025 CDOB masa transisi penyesuaian`
+6. Fetch: peraturan.bpk.go.id details page. It failed with a client error.
+7. Search: `"Nomor 20 Tahun 2025" ... "3 (tiga) kali sehari"`, then a fetch of the literasihukum.com metadata page. Effective 3 July 2025, no transition period shown, and it gave the official PDF link.
+8. Fetch: PerBPOM 20/2025 PDF (two parts). Point 3.21: temperature checked "minimal 3 (tiga) kali sehari", and "Untuk produk rantai dingin, pemantauan harus dilakukan terus menerus secara elektronik (data logger)". Point 9.7: transport deviations must be reported within 24 hours.
+- Caveat: I only saw the PDF through WebFetch's summarising model, not the raw text. Point 3.21 is quoted by that model. A human fact-checker should open the PDF and confirm it.
+
+## Questions I would have asked
+- None. The one real issue (twice a day is below the legal minimum) could have justified a question under the rule "ask only if a wrong guess would ruin the result". I handled it with a prominent flag and a one-line swap instead, so the user still gets a finished memo straight away.
+
+## What the self-review caught (quality bar plus critic and fact-checker checklists, done by me)
+- **Main catch: the user's rule conflicts with the regulation.** Twice a day is below BPOM's minimum of 3 checks a day, and BPOM also requires a continuous data logger for CCP. An as-asked memo would put a non-compliant standard in writing. Fix: the memo uses 3 checks (morning, midday, afternoon), the change is flagged at the very top, and the user gets the exact sentence to swap back plus a recommendation to check with QA/APJ first.
+- **Outdated regulation.** My first draft in my head cited the 2019 guideline. The press release showed it was replaced. Fixed to cite No. 20/2025, and the 2019 rule is noted only as backing.
+- **Likely reader follow-ups now answered:** what times to read, who records it, weekends and holidays (1 Jan 2027 is a public holiday, and cold chain does not stop), what "same day" means (a cut-off time, left in brackets), what to include in a report, what to do with affected stock (hold, label, do not ship), and that the data logger still has to run.
+- **Dates checked:** 15 Dec 2026 is a Tuesday, 23 Dec 2026 a Wednesday, 1 Jan 2027 a Friday. I chose a 23 Dec deadline so it comes before the Christmas holiday.
+- **Brackets kept to things I truly cannot know:** the sender's name and title, the QA contact, and the cut-off time. They are listed in one line after the memo, as `write` instructs.
+- **Not sent, no buying or submitting.** The handover says so.
+- One claim I left a little soft: the memo says thermometers should be "calibrated". The calibration rule (at least once a year) is in the 2019 annex, and I did not confirm it in the 2025 text. Since this is an internal instruction and not a regulatory claim, I left it in.
+
+## Where the skill instructions were unclear, contradictory or unhelpful
+1. **"Use their facts" versus "research and check".** `write` says both "if the piece mentions rules ... research and check them" and "If they gave you notes ... use those facts and do not add new claims without a source". It does not say what to do when the person's own instruction conflicts with what research finds. This is the most important decision in the case, and the skill is silent on it. Suggested addition: "If the person's instruction conflicts with a law or rule you found, do not silently follow or silently change it. Flag it at the very top with the source, deliver the version that is compliant (or the person's version plus a clear warning), and give the one-line change to switch."
+2. **The memo shape in `deliverables.md` is wrong for this kind of memo.** The "Memo or briefing" shape (Bottom line, Key points, Details, Risks and open questions, Next steps, **Sources**) fits a briefing sent up to a boss. It does not fit an instruction memo sent down to staff. If followed literally, it would give branch heads a "Risks and open questions" and "Sources" section. I ignored the shape and used To/From/Subject, the rules, and actions with a deadline. Suggest two shapes: "Briefing memo (upward)" and "Instruction or announcement memo (to staff)".
+3. **Language rule versus audience.** The quality bar says "Matches the person's language". The user wrote in English, but the readers are Indonesian branch heads, and Bahasa Indonesia may be better for them. The skill only considers the requester's language, not the recipient's. I followed the rule (English) and offered Indonesian as the one next step. A better rule: "Write in the language the recipients use, if clear; otherwise the person's language."
+4. **Where sources go in a piece that is sent.** `do` says every important fact carries its source, and the deliverables memo shape has a Sources section. But for a memo that will be sent, a link list inside the memo is odd. I put the regulation's name inside the memo (it gives authority) and the links in the handover. The `write` skill should say this explicitly.
+5. **Too much handover.** `write` step 5 allows the result plus "at most one line each" for assumed, unconfirmed and left-for-you, plus one offer (from `do`). With the top-of-reply flag and the "swap back" note, my reply has about 6 short blocks around the memo. Each is useful here, but the skill gives no guidance on where an important warning goes. It must come **before** the deliverable, or the user may copy the memo without reading it, yet the handover order puts everything after the result. Suggest: "A conflict or safety warning goes above the result; everything else goes after."
+6. **Sizing vs. effort in a plain chat.** For Standard, "send the critic and fact-checker ... up to 2 rounds" becomes "review it yourself" with no sub-agents. That is fine. But the skill does not say to try to verify facts first-hand (open the PDF) rather than trust a summary. In practice WebFetch's summariser stood between me and the regulation. A line like "quote the exact sentence from the source for any rule you rely on" would help.
+7. **"Save as a file when you can"** (from `effort-levels` for Standard) does not apply in a plain claude.ai chat. `do` says to use "an artifact or a clean block" there. For a memo to paste into email or WhatsApp, a clean block in the reply is right, and I did that. That part was clear enough.
