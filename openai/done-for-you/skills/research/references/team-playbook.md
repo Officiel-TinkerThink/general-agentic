@@ -7,7 +7,8 @@ without edits. You keep going until it is done, without asking the person anythi
 unless only they can decide.
 
 ## 1. Set up
-Make a work folder `done-for-you-work/<short-topic>/` when you can save files. Keep these:
+Make a work folder `done-for-you-work/<short-topic>/` in the current working folder when you
+can save files, and always give helpers its full (absolute) path. Keep these:
 - `brief.md`: the request in the person's own words; who will read the report; the
   decision it must support; the 3–6 sub-questions; the 2–3 assumptions that would change
   the answer; the review setting (below).
@@ -21,8 +22,8 @@ Without files (a ChatGPT chat), keep the same notes briefly in your own working 
 ## 2. Review setting (the person decides)
 Read the request for how much reviewing they want:
 - A number: "review it 3 times", "5 rounds of review", "check it twice" -> up to that many
-  rounds. Stop earlier only if the critic passes it and the reviewer says READY in the
-  same round. Run every round only if they say so ("exactly 5", "all 5 rounds").
+  rounds. Stop earlier if the critic passes it and the reviewer says READY in the same
+  round, or if the job stalls (section 5). Run every round only if they say so ("exactly 5", "all 5 rounds").
 - No limit: "until it's done", "until it's perfect", "unlimited", "no limit", "as long as
   it takes" -> unlimited, with a safety cap of 10 rounds.
 - Nothing said -> the default: 3 rounds for a report or Deep job, 2 for a Standard job.
@@ -39,7 +40,8 @@ can change it next time ("say 'review it 5 times' or 'keep reviewing until it's 
 - **SYNTHESISE**: read the digests and notes, settle conflicts, update `state.md`, and
   write the storyline: the recommendation and the 3–5 findings that support it.
 - **WRITE**: send the writer to draft the whole report, or to revise named sections, from
-  the brief, `state.md`, `analysis.md` and the research notes. (Or write it yourself.)
+  the brief, `state.md`, `analysis.md`, the research notes and the full path of
+  `references/report-shape.md`. (Or write it yourself.)
 - **REVIEW ROUND**: send the critic and the reviewer in parallel on the latest draft.
 - **FINISH**: polish, save the final file, hand over.
 
@@ -103,10 +105,10 @@ plainly in the report's "Not confirmed" section and in the handover.
   "access", "requested" and rewrite any sentence about how the work was done as a plain
   statement of fact; check the executive summary is 450 words or fewer; check low / likely
   / high run in order and no action comes before the approval it needs.
-- Save the final report as a Word file if you can make one, else a clean
+- Save the final report as a Word file if you can make one without installing anything, else a clean
   Markdown file named for the topic, plus a copy of the Markdown. In a ChatGPT chat, put it in
   a canvas if available, else in the reply.
 - Chat handover (under 300 words): the recommendation in one or two sentences, the 3
   numbers that matter, the decision needed and by when, what could not be confirmed, the
-  file name, and one line on the review setting used (e.g. "Reviewed in 3 rounds, the
-  default; reviewer passed it on round 2").
+  file name, and one line on the review setting used (e.g. "Review limit 3, the default;
+  the critic and reviewer passed it on round 2, so 2 rounds ran").

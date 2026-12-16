@@ -31,11 +31,12 @@ Produce a clear verdict and, when they will send or use the item, a fixed versio
 
 ## Helpers on OpenAI (Codex and ChatGPT)
 
-This plugin has five helpers: the researcher, the writer, the critic, the fact-checker and the reviewer. Their full instructions are in `helpers/researcher.md`, `helpers/writer.md`, `helpers/critic.md`, `helpers/fact-checker.md` and `helpers/reviewer.md` at the top of this plugin's folder. Use the ones this skill names.
+This plugin has five helpers: the researcher, the writer, the critic, the fact-checker and the reviewer. Their full instructions are in the plugin's `helpers/` folder, two folders up from this SKILL.md: `../../helpers/researcher.md`, `../../helpers/writer.md`, `../../helpers/critic.md`, `../../helpers/fact-checker.md` and `../../helpers/reviewer.md`. Use only the helpers named in this skill's steps above.
 
 - **If custom agents with these names exist** (`done_for_you_researcher`, `done_for_you_writer`, `done_for_you_critic`, `done_for_you_fact_checker`, `done_for_you_reviewer`) (Codex, after the optional agent files are installed), spawn those by name. They are set to the `gpt-6-luna` model.
 - **Otherwise, if you can spawn subagents** (Codex), spawn a subagent for each helper with model `gpt-6-luna` and reasoning effort `medium`, and give it the matching helper file's instructions plus its task.
-- Spawn the researchers together so they run in parallel, and the critic with the fact-checker or reviewer together.
+- Run independent helpers in parallel: spawn them all first, then wait for all of them. Spawn the researchers together, and the two checkers this skill names (the critic with the fact-checker, or the critic with the reviewer) together.
+- Give each helper full (absolute) paths to any folder or file it needs. Helpers search and open web pages with the web search tool.
 - **If you cannot spawn subagents** (for example in a ChatGPT chat), do each helper's job yourself, one after another, following its instructions as closely as you can.
 - **If `gpt-6-luna` is not available**, use the smallest fast model you are offered and say nothing about it to the person.
 

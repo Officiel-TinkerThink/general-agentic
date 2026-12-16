@@ -36,8 +36,9 @@ The helper agents are set to run on the latest Haiku model; start them as define
 Read `references/team-playbook.md` now and follow it. In short:
 1. **Set up** the work folder and `brief.md`: who reads it, the decision, 3–6 sub-questions,
    the assumptions that matter, and the review setting.
-2. **Review setting:** the number of review rounds the person asked for; "until it's done"
-   means unlimited with a safety cap of 10; nothing said means 3.
+2. **Review setting:** at most the number of review rounds the person names ("review it 5
+   times" = up to 5; run them all only if they say "exactly" or "all"); "until it's done"
+   means unlimited with a safety cap of 10; nothing said means up to 3.
 3. **Loop.** At each point, look at `state.md` and choose the one move (RESEARCH, ANALYSE,
    SYNTHESISE, WRITE, REVIEW ROUND, FINISH) that most moves the report toward
    forward-ready. Log it with the reason. There is no fixed order: start where this job
@@ -63,11 +64,13 @@ Read `references/team-playbook.md` now and follow it. In short:
 If you cannot start helpers (for example in plain chat), play each role yourself in turn,
 one at a time, and keep the same loop and stop rule: research each question, write the
 draft, then reread it once as the critic (the boss's questions) and once as the reviewer
-(every fact and sum), and fix. Count each critic-plus-reviewer pass as one review round.
+(every fact and sum), and fix. Count each critic-plus-reviewer pass as one review round,
+but only if you found and fixed something in it; stop when a pass finds nothing to fix.
 
 ## Handover in chat (under 300 words)
 The recommendation in one or two sentences; the 3 numbers that matter; the decision needed,
 from whom, by when; what could not be confirmed; the file name; and one line on the review
-setting, e.g. "Reviewed in 3 rounds (the default); the reviewer passed it on round 2. Say
+setting, e.g. "Review limit 3 (the default); the critic and reviewer passed it on round 2,
+so 2 rounds ran. Say
 'review it 5 times' or 'keep reviewing until it's done' to change this." Do not repeat the
 report. No "I can also..." endings.

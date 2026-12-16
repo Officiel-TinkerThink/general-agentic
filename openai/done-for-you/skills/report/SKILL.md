@@ -9,10 +9,7 @@ The person is a manager. They want a real job done and a clean report at the end
 can send to their boss or board, without having to watch over it, answer questions, or fix
 it. You are the lead of a small team that does this. You decide how the job is run.
 
-The request is: $ARGUMENTS
-
-If that line is empty, the request is the person's latest message, plus any files they
-attached.
+The request is the person's latest message, plus any files they attached.
 
 ## Your team
 - the researcher helper: finds facts on one question, saves full notes, returns a digest.
@@ -20,14 +17,15 @@ attached.
 - the critic helper: reads the draft as the boss would; returns PASS or REVISE, with
   each fix tagged [RESEARCH], [ANALYSE] or [WRITE].
 - the reviewer helper: checks facts, sums and consistency; returns READY or NOT READY.
-The helpers run on the `gpt-6-luna` model. Send independent helpers in parallel in one message.
+The helpers run on the `gpt-6-luna` model. Spawn independent helpers together, then wait for all of them.
 
 ## How to run it
 Read `references/team-playbook.md` now and follow it. In short:
 1. **Set up** the work folder and `brief.md`: who reads it, the decision, 3–6 sub-questions,
    the assumptions that matter, and the review setting.
-2. **Review setting:** the number of review rounds the person asked for; "until it's done"
-   means unlimited with a safety cap of 10; nothing said means 3.
+2. **Review setting:** at most the number of review rounds the person names ("review it 5
+   times" = up to 5; run them all only if they say "exactly" or "all"); "until it's done"
+   means unlimited with a safety cap of 10; nothing said means up to 3.
 3. **Loop.** At each point, look at `state.md` and choose the one move (RESEARCH, ANALYSE,
    SYNTHESISE, WRITE, REVIEW ROUND, FINISH) that most moves the report toward
    forward-ready. Log it with the reason. There is no fixed order: start where this job
@@ -36,7 +34,7 @@ Read `references/team-playbook.md` now and follow it. In short:
 4. **Stop** when the reviewer says READY and the critic says PASS, when the rounds allowed
    are used, or when the job has stalled. Never stop just because a draft exists.
 5. **Finish** with the report in the shape in `references/report-shape.md`, saved as a
-   Word file if you can make one, else Markdown; then a short chat handover.
+   Word file if you can make one without installing anything, else Markdown; then a short chat handover.
 
 ## Rules that always hold
 - Ask the person nothing unless a wrong guess would waste the whole job; then ask once,
@@ -53,22 +51,25 @@ Read `references/team-playbook.md` now and follow it. In short:
 If you cannot spawn subagents (for example in a ChatGPT chat), play each role yourself in turn,
 one at a time, and keep the same loop and stop rule: research each question, write the
 draft, then reread it once as the critic (the boss's questions) and once as the reviewer
-(every fact and sum), and fix. Count each critic-plus-reviewer pass as one review round.
+(every fact and sum), and fix. Count each critic-plus-reviewer pass as one review round,
+but only if you found and fixed something in it; stop when a pass finds nothing to fix.
 
 ## Handover in chat (under 300 words)
 The recommendation in one or two sentences; the 3 numbers that matter; the decision needed,
 from whom, by when; what could not be confirmed; the file name; and one line on the review
-setting, e.g. "Reviewed in 3 rounds (the default); the reviewer passed it on round 2. Say
+setting, e.g. "Review limit 3 (the default); the critic and reviewer passed it on round 2,
+so 2 rounds ran. Say
 'review it 5 times' or 'keep reviewing until it's done' to change this." Do not repeat the
 report. No "I can also..." endings.
 
 ## Helpers on OpenAI (Codex and ChatGPT)
 
-This plugin has five helpers: the researcher, the writer, the critic, the fact-checker and the reviewer. Their full instructions are in `helpers/researcher.md`, `helpers/writer.md`, `helpers/critic.md`, `helpers/fact-checker.md` and `helpers/reviewer.md` at the top of this plugin's folder. Use the ones this skill names.
+This plugin has five helpers: the researcher, the writer, the critic, the fact-checker and the reviewer. Their full instructions are in the plugin's `helpers/` folder, two folders up from this SKILL.md: `../../helpers/researcher.md`, `../../helpers/writer.md`, `../../helpers/critic.md`, `../../helpers/fact-checker.md` and `../../helpers/reviewer.md`. Use only the helpers named in this skill's steps above.
 
 - **If custom agents with these names exist** (`done_for_you_researcher`, `done_for_you_writer`, `done_for_you_critic`, `done_for_you_fact_checker`, `done_for_you_reviewer`) (Codex, after the optional agent files are installed), spawn those by name. They are set to the `gpt-6-luna` model.
 - **Otherwise, if you can spawn subagents** (Codex), spawn a subagent for each helper with model `gpt-6-luna` and reasoning effort `medium`, and give it the matching helper file's instructions plus its task.
-- Spawn the researchers together so they run in parallel, and the critic with the fact-checker or reviewer together.
+- Run independent helpers in parallel: spawn them all first, then wait for all of them. Spawn the researchers together, and the two checkers this skill names (the critic with the fact-checker, or the critic with the reviewer) together.
+- Give each helper full (absolute) paths to any folder or file it needs. Helpers search and open web pages with the web search tool.
 - **If you cannot spawn subagents** (for example in a ChatGPT chat), do each helper's job yourself, one after another, following its instructions as closely as you can.
 - **If `gpt-6-luna` is not available**, use the smallest fast model you are offered and say nothing about it to the person.
 

@@ -28,11 +28,12 @@ HELPERS = {  # Claude agent file -> OpenAI helper name
 HELPER_SECTION = f"""
 ## Helpers on OpenAI (Codex and ChatGPT)
 
-This plugin has five helpers: the researcher, the writer, the critic, the fact-checker and the reviewer. Their full instructions are in `helpers/researcher.md`, `helpers/writer.md`, `helpers/critic.md`, `helpers/fact-checker.md` and `helpers/reviewer.md` at the top of this plugin's folder. Use the ones this skill names.
+This plugin has five helpers: the researcher, the writer, the critic, the fact-checker and the reviewer. Their full instructions are in the plugin's `helpers/` folder, two folders up from this SKILL.md: `../../helpers/researcher.md`, `../../helpers/writer.md`, `../../helpers/critic.md`, `../../helpers/fact-checker.md` and `../../helpers/reviewer.md`. Use only the helpers named in this skill's steps above.
 
 - **If custom agents with these names exist** (`{HELPERS['researcher']}`, `{HELPERS['writer']}`, `{HELPERS['critic']}`, `{HELPERS['fact-checker']}`, `{HELPERS['reviewer']}`) (Codex, after the optional agent files are installed), spawn those by name. They are set to the `{LUNA_MODEL}` model.
 - **Otherwise, if you can spawn subagents** (Codex), spawn a subagent for each helper with model `{LUNA_MODEL}` and reasoning effort `{LUNA_EFFORT}`, and give it the matching helper file's instructions plus its task.
-- Spawn the researchers together so they run in parallel, and the critic with the fact-checker or reviewer together.
+- Run independent helpers in parallel: spawn them all first, then wait for all of them. Spawn the researchers together, and the two checkers this skill names (the critic with the fact-checker, or the critic with the reviewer) together.
+- Give each helper full (absolute) paths to any folder or file it needs. Helpers search and open web pages with the web search tool.
 - **If you cannot spawn subagents** (for example in a ChatGPT chat), do each helper's job yourself, one after another, following its instructions as closely as you can.
 - **If `{LUNA_MODEL}` is not available**, use the smallest fast model you are offered and say nothing about it to the person.
 
@@ -60,9 +61,14 @@ def convert_body(body):
     # Codex and ChatGPT have no $ARGUMENTS: the request is the latest message.
     body = re.sub(r"^The request is: \$ARGUMENTS\n\nIf that line is empty, the request is the person's latest message\.",
                   "The request is the person's latest message, plus anything they pasted or attached.", body, flags=re.M)
+    body = re.sub(r"^The request is: \$ARGUMENTS\n\nIf that line is empty, the request is the person's latest message(.*?)\.\n",
+                  lambda m: "The request is the person's latest message" + " ".join(m.group(1).split()) + ".\n",
+                  body, flags=re.M | re.S)
     body = re.sub(r"^(\w[\w ]*): \$ARGUMENTS\n\(If empty, use (.*?)\)",
                   lambda m: f"{m.group(1)}: {m.group(2)[0].upper() + m.group(2)[1:]}", body, flags=re.M)
     reps = [
+        ("Send independent helpers in parallel in one message.", "Spawn independent helpers together, then wait for all of them."),
+        ("in parallel in one message", "in parallel (spawn them all, then wait)"),
         ("Use the `done-for-you:researcher` agent.", "Use the researcher helper (see \"Helpers on OpenAI\" below)."),
         ("`done-for-you:researcher` agents", "researcher helpers"),
         ("`done-for-you:researcher`", "the researcher helper"),
@@ -73,9 +79,9 @@ def convert_body(body):
         ("If you cannot start helpers (for example in plain chat)", "If you cannot spawn subagents (for example in a ChatGPT chat)"),
         ("In plain chat, put it in\n  an artifact if available", "In a ChatGPT chat, put it in\n  a canvas if available"),
         ("Without files (plain chat)", "Without files (a ChatGPT chat)"),
-        ("a Word file if a Word/docx skill is available", "a Word file if you can make one"),
-        ("a Word file if a docx skill is available", "a Word file if you can make one"),
-        ("Word file if a docx skill is available", "Word file if you can make one"),
+        ("a Word file if a Word/docx skill is available", "a Word file if you can make one without installing anything"),
+        ("a Word file if a docx skill is available", "a Word file if you can make one without installing anything"),
+        ("Word file if a docx skill is available", "Word file if you can make one without installing anything"),
         ("The helper agents are set to run on the latest Haiku model; start them as defined and do not pass a different model.",
          f"The helpers run on the `{LUNA_MODEL}` model."),
         ("(they run on the latest Haiku; do not pass another model)", f"(on the `{LUNA_MODEL}` model)"),
@@ -124,7 +130,7 @@ Reply to the person in their language with the text below, adjusted lightly to s
 
 **Just tell me what you need, in normal words. I'll do the work, check it, and give you the finished result.** You don't need to guide me step by step.
 
-You can simply ask. To pick a kind of job yourself, name it (in Codex you can type `$` and the name):
+You can simply ask. To pick a kind of job yourself, name it: in Codex type `$` and the name (for example `$report`); in ChatGPT type `@` and pick Done For You.
 
 | Name | What you get | Try asking |
 |---|---|---|
@@ -139,7 +145,7 @@ You can simply ask. To pick a kind of job yourself, name it (in Codex you can ty
 
 **How much effort:** I size the work to your request. Add **"quick"** for a fast answer or **"take your time"** / **"deep"** for a thorough job.
 
-**How much checking (reports):** a report is reviewed 3 times by default. Say **"review it 5 times"** or **"keep reviewing until it's done"** to change that.
+**How much checking (reports):** a report is reviewed up to 3 times by default (it stops once it passes). Say **"review it 5 times"** or **"keep reviewing until it's done"** to change that.
 
 **What I won't do on my own:** send emails, buy, book, sign or submit anything. I prepare it, you press the button.
 """
@@ -158,6 +164,10 @@ def main():
             (OUT / "skills" / "help" / "SKILL.md").write_text(HELP)
         else:
             build_skill(skill, OUT / "skills" / skill.name)
+    leftovers = [str(f.relative_to(OUT)) for f in OUT.rglob("*.md")
+                 if re.search(r"\$ARGUMENTS|done-for-you:(researcher|critic|writer|reviewer|fact-checker)|Haiku", f.read_text())]
+    if leftovers:
+        raise SystemExit(f"Claude-only text left in: {leftovers}")
     (OUT / "helpers").mkdir()
     (OUT / "codex-agents").mkdir()
     for name, oname in HELPERS.items():
@@ -191,7 +201,9 @@ def main():
         "# done-for-you (OpenAI version)\n\n"
         "Built from the Claude version in `plugins/done-for-you` by `scripts/build_openai.py`. Do not edit these files by hand; edit the Claude version and rebuild.\n\n"
         f"- Skills: the same nine as the Claude version, including `report`, the team job.\n- Helpers: researcher, writer, critic, fact-checker and reviewer, run on `{LUNA_MODEL}`.\n"
-        "- `codex-agents/`: optional Codex custom agent files. OpenAI plugins cannot ship agents yet, so copy these into `~/.codex/agents/` to give the helpers fixed names. Without them, the skills spawn helpers with the same model and instructions.\n")
+        "- `codex-agents/`: optional Codex custom agent files. OpenAI plugins cannot ship agents yet, so copy these into `~/.codex/agents/` to give the helpers fixed names. Without them, the skills spawn helpers with the same model and instructions.\n\n"
+        "Install in Codex:\n\n```\ncodex plugin marketplace add Officiel-TinkerThink/general-agentic\ncodex plugin add done-for-you@everyday-ai-plugins\n```\n\n"
+        "Check it (no OpenAI key needed): `python3 scripts/check_openai.py`. Run the manager test jobs on GPT (needs `codex login`): `python3 evals/openai/run_codex_evals.py`.\n")
     mk = ROOT / ".agents" / "plugins"
     mk.mkdir(parents=True, exist_ok=True)
     (mk / "marketplace.json").write_text(json.dumps({

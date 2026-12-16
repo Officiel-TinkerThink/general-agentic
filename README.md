@@ -45,13 +45,22 @@ claude plugin install done-for-you@everyday-ai-plugins
 ### In ChatGPT or Codex (OpenAI)
 The same plugin also comes in an OpenAI version, with the helpers running on OpenAI's GPT-6 Luna model.
 
-- **ChatGPT desktop app or Codex app:** add the marketplace `Officiel-TinkerThink/general-agentic` (in Codex: `codex plugin marketplace add Officiel-TinkerThink/general-agentic`), restart the app, open the **Plugins Directory**, choose **Everyday AI Plugins** and install **Done For You**.
+- **Codex (command line):** run these two lines once:
+  ```
+  codex plugin marketplace add Officiel-TinkerThink/general-agentic
+  codex plugin add done-for-you@everyday-ai-plugins
+  ```
+- **ChatGPT desktop app or Codex app:** add the marketplace `Officiel-TinkerThink/general-agentic` (or run the first line above), restart the app, open the **Plugins Directory**, choose **Everyday AI Plugins** and install **Done For You**.
 - **ChatGPT for a company workspace:** an admin can import it under **Admin > Plugins** from this GitHub repo.
-- **Optional, Codex only:** copy the three files in `openai/done-for-you/codex-agents/` into your `~/.codex/agents/` folder. This gives the helpers fixed names. Without it, the plugin still starts the same helpers on GPT-6 Luna by itself.
+- **Optional, Codex only:** copy the five files in `openai/done-for-you/codex-agents/` into your `~/.codex/agents/` folder. This gives the helpers fixed names. Without it, the plugin still starts the same helpers on GPT-6 Luna by itself.
 
 In a plain ChatGPT chat there are no helpers, so ChatGPT does the research and the checking itself, step by step, like a plain Claude chat does.
 
-*The OpenAI version was built and checked for format here, but not yet tried inside ChatGPT or Codex.*
+**To pick the job yourself:** in Codex type `$report` (or `$do`, `$write`, and so on); in ChatGPT type `@` and pick Done For You. Codex shows the model only the skill names, not their descriptions, so naming the job makes sure the right one runs.
+
+**Give it a folder it can write to:** in Codex, open a folder you trust, so it can save the work and the final report there. Turn on live web search (`web_search = "live"` in `~/.codex/config.toml`) for the freshest sources.
+
+*Tested on 16 Dec 2026 with the real Codex CLI (0.178): it installs from GitHub, shows all nine skills, and GPT-6 Luna is in its model list (`python3 scripts/check_openai.py` repeats these checks). Jobs have not yet been run on GPT models; `python3 evals/openai/run_codex_evals.py` runs the five manager test jobs once you are signed in to Codex.*
 
 ### Good to know
 - In **Cowork** and **Claude Code**, Claude can use the full team (researchers, critic, fact-checker) and save Word, Excel and PowerPoint files to your folder.

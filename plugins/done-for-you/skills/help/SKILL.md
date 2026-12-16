@@ -26,6 +26,6 @@ Reply to the person in their language with the text below, adjusted lightly to s
 
 **How much effort:** I size the work to your request. Add **"quick"** for a fast answer or **"take your time"** / **"deep"** for a thorough job.
 
-**How much checking (reports):** a report is reviewed 3 times by default. Say **"review it 5 times"** or **"keep reviewing until it's done"** to change that.
+**How much checking (reports):** a report is reviewed up to 3 times by default (it stops once it passes). Say **"review it 5 times"** or **"keep reviewing until it's done"** to change that.
 
 **What I won't do on my own:** send emails, buy, book, sign or submit anything. I prepare it, you press the button.

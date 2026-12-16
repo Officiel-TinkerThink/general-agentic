@@ -88,4 +88,4 @@ specific error the graders named.
 
 ## Not tested
 - Helpers as separate Haiku agents (environment has no Haiku access and no nested agents).
-- The OpenAI version inside ChatGPT or Codex (the Codex CLI install was not allowed here).
+- The OpenAI version running jobs on GPT models: needs an OpenAI sign-in, and this test machine cannot reach OpenAI. Install and skill loading were tested in the real Codex CLI on 16 Dec 2026; see evals/openai/log.md.
